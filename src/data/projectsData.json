@@ -1,0 +1,493 @@
+[
+    {
+        "id": 5,
+        "image": "/flyers/Website-1.jpg",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 5,
+        "image": "/flyers/Website-2.jpg",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 5,
+        "image": "/flyers/Website-3.jpg",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 5,
+        "image": "/flyers/1.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 99,
+        "image": "/flyers/2.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 3,
+        "image": "/flyers/3.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 4,
+        "image": "/flyers/4.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 6,
+        "image": "/flyers/5.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 7,
+        "image": "/flyers/6.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 9,
+        "image": "/flyers/7.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 10,
+        "image": "/flyers/8.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 11,
+        "image": "/flyers/9.png",
+        "category": [
+            "Web Development"
+        ]
+    },
+    {
+        "id": 8,
+        "image": "/flyers/app/Aimpin.jpg",
+        "title": "Rently",
+        "category": [
+            "App Development"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "conceptualized and implemented a user-friendly UI/UX design for a burger purchasing application, seamlessly blending creativity and functionality. The app, centered around the delightful experience of ordering burgers, features an intuitive interface that prioritizes user engagement. Leveraging my skills in UI/UX design and app development, I ensured a visually appealing and responsive design that enhances the overall user journey. The application not only streamlines the process of ordering burgers but also incorporates a visually appealing layout to stimulate user interaction. Through thoughtful design choices and meticulous attention to detail, the project not only met functional requirements but also delivered a delightful and enjoyable experience for users navigating the app."
+        ],
+        "challenge": {
+            "text1": "Launching Rently presented us with several significant challenges. Firstly, creating a comprehensive platform that caters to the diverse needs of renters demanded integration of various features, from property search filters to virtual tours. Ensuring seamless communication between landlords and tenants was paramount, requiring the implementation of sophisticated messaging systems to facilitate inquiries and bookings efficiently.",
+            "text2": "Moreover, designing an intuitive and user-friendly interface was crucial for engaging both landlords and renters, considering the varying levels of tech-savviness among users. Ensuring the security and privacy of sensitive rental information was another challenge we encountered. Implementing robust encryption methods and data protection measures was essential to safeguard user data and uphold trust in the platform.",
+            "text3": "Additionally, scalability was a key consideration in the development process to accommodate a growing user base and expanding database of rental properties without compromising platform performance. Furthermore, streamlining the onboarding process for landlords while maintaining quality standards posed a unique challenge. Developing comprehensive training programs and providing ongoing support were necessary to ensure that landlords were equipped with the necessary tools and resources to list their properties effectively through the platform."
+        },
+        "solution": "To address the challenges faced in developing Rently, we devised a comprehensive solution aimed at delivering a seamless and user-friendly app experience for both landlords and renters.",
+        "step1": "Embark on a transformative journey of discovery with Rently Solutions. Navigating complexities, we unveil opportunities and tailor innovative solutions, guiding you to unparalleled success in finding your dream rental home.",
+        "step2": "Prototype the future with precision and creativity at Rently Solutions. We transform concepts into tangible realities, ensuring your vision evolves seamlessly into an innovative and functional prototype. Experience the power of finding your ideal rental home brought to life",
+        "step3": "Test with confidence at Rently Solutions. Our rigorous testing ensures seamless functionality, validating every aspect of your rental search app for a flawless and reliable end product. Trust us to deliver excellence in every rental interaction.",
+        "step4": "Build your digital rental vision with Rently Solutions. Our skilled team transforms rental concepts into scalable, robust solutions, ensuring your project's success. We've overcome significant challenges in developing Rently, creating a feature-rich app that revolutionizes how users search for properties and connect with landlords, empowering renters to find their perfect home with ease."
+    },
+    {
+        "id": 9,
+        "image": "/flyers/app/Askbart.jpg",
+        "title": "Buy Burger",
+        "category": [
+            "Askbart"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "conceptualized and implemented a user-friendly UI/UX design for a burger purchasing application, seamlessly blending creativity and functionality. The app, centered around the delightful experience of ordering burgers, features an intuitive interface that prioritizes user engagement. Leveraging my skills in UI/UX design and app development, I ensured a visually appealing and responsive design that enhances the overall user journey. The application not only streamlines the process of ordering burgers but also incorporates a visually appealing layout to stimulate user interaction. Through thoughtful design choices and meticulous attention to detail, the project not only met functional requirements but also delivered a delightful and enjoyable experience for users navigating the app."
+        ]
+    },
+    {
+        "id": 10,
+        "image": "/flyers/app/BDO.jpg",
+        "title": "BDO",
+        "category": [
+            "App Development"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "conceptualized and implemented a user-friendly UI/UX design for a burger purchasing application, seamlessly blending creativity and functionality. The app, centered around the delightful experience of ordering burgers, features an intuitive interface that prioritizes user engagement. Leveraging my skills in UI/UX design and app development, I ensured a visually appealing and responsive design that enhances the overall user journey. The application not only streamlines the process of ordering burgers but also incorporates a visually appealing layout to stimulate user interaction. Through thoughtful design choices and meticulous attention to detail, the project not only met functional requirements but also delivered a delightful and enjoyable experience for users navigating the app."
+        ],
+        "challenge": {
+            "text1": "Launching BDO presented us with significant challenges. Firstly, creating a comprehensive platform that caters to the diverse financial needs of individuals and businesses demanded integration of various features, from budget tracking tools to investment portfolio management. Ensuring seamless communication between users and financial institutions was paramount, requiring the implementation of secure channels for transactions, inquiries, and data analysis.",
+            "text2": "Moreover, designing an intuitive and user-friendly interface was crucial for engaging both seasoned investors and individuals new to financial management. Ensuring the security and privacy of sensitive financial information, such as account details and transaction history, was another challenge we encountered. Implementing robust encryption methods and data protection measures was essential to safeguard user data and maintain trust in the platform.",
+            "text3": "Additionally, scalability was a key consideration in the development process to accommodate a growing user base and expanding range of financial services without compromising platform performance. Furthermore, streamlining the onboarding process for users while maintaining quality standards posed a unique challenge. Developing comprehensive educational resources and providing personalized support were necessary to ensure that users were equipped with the necessary tools and knowledge to manage their finances effectively through the platform."
+        },
+        "solution": "To address the challenges faced in developing BDO, we devised a comprehensive solution aimed at delivering a seamless and user-friendly app experience for financial management.",
+        "step1": "Embark on a transformative journey of financial discovery with BDO Solutions. Navigating complexities, we unveil opportunities and tailor innovative solutions, guiding you to unparalleled success in managing your finances efficiently and effectively.",
+        "step2": "Prototype the future with precision and creativity at BDO Solutions. We transform concepts into tangible realities, ensuring your vision evolves seamlessly into an innovative and functional prototype. Experience the power of financial management brought to life.",
+        "step3": "Test with confidence at BDO Solutions. Our rigorous testing ensures seamless functionality, validating every aspect of your financial app for a flawless and reliable end product. Trust us to deliver excellence in every financial interaction.",
+        "step4": "Build your digital financial vision with BDO Solutions. Our skilled team transforms concepts into robust, scalable solutions, ensuring your financial project becomes a standout success. Let's bring your financial ideas to life and empower individuals and businesses to achieve financial prosperity with confidence."
+    },
+    {
+        "id": 11,
+        "image": "/flyers/app/D2 Cleaning.jpg",
+        "title": "CleanPro",
+        "category": [
+            "App Development"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "conceptualized and implemented a user-friendly UI/UX design for a burger purchasing application, seamlessly blending creativity and functionality. The app, centered around the delightful experience of ordering burgers, features an intuitive interface that prioritizes user engagement. Leveraging my skills in UI/UX design and app development, I ensured a visually appealing and responsive design that enhances the overall user journey. The application not only streamlines the process of ordering burgers but also incorporates a visually appealing layout to stimulate user interaction. Through thoughtful design choices and meticulous attention to detail, the project not only met functional requirements but also delivered a delightful and enjoyable experience for users navigating the app."
+        ],
+        "challenge": {
+            "text1": "Launching CleanPro posed several significant challenges. Firstly, creating a comprehensive platform that caters to the diverse needs of professional cleaners and clients demanded integration of various features, from booking systems to service customization options. Ensuring seamless communication between cleaners and clients was paramount, requiring the implementation of efficient notification systems for job requests, updates, and feedback.",
+            "text2": "Moreover, designing an intuitive and user-friendly interface was crucial for engaging both clients seeking cleaning services and professional cleaners looking for job opportunities. Ensuring the security and privacy of sensitive customer information, such as home or office layouts and cleaning preferences, was another challenge we encountered. Implementing robust encryption methods and data protection measures was essential to safeguard user data and maintain trust in the platform.",
+            "text3": "Additionally, scalability was a key consideration in the development process to accommodate a growing number of cleaning professionals and an expanding client base without compromising platform performance. Furthermore, streamlining the onboarding process for cleaners while maintaining quality standards posed a unique challenge. Developing comprehensive training resources and providing ongoing support were necessary to ensure that cleaners were equipped with the necessary tools and knowledge to deliver exceptional cleaning services through the platform."
+        },
+        "solution": "To address the challenges faced in developing CleanPro, we devised a comprehensive solution aimed at delivering a seamless and user-friendly app experience for cleaning solutions.",
+        "step1": "Embark on a transformative journey of cleaning discovery with CleanPro Solutions. Navigating complexities, we unveil opportunities and tailor innovative solutions, guiding you to unparalleled success in managing your cleaning needs efficiently and effectively.",
+        "step2": "Prototype the future with precision and creativity at CleanPro Solutions. We transform concepts into tangible realities, ensuring your vision evolves seamlessly into an innovative and functional prototype. Experience the power of cleaning solutions brought to life.",
+        "step3": "Test with confidence at CleanPro Solutions. Our rigorous testing ensures seamless functionality, validating every aspect of your cleaning app for a flawless and reliable end product. Trust us to deliver excellence in every cleaning interaction.",
+        "step4": "Build your digital cleaning vision with CleanPro Solutions. Our skilled team expertly transforms concepts into scalable, robust solutions, making your cleaning project a standout success. By overcoming development challenges, we've created a feature-rich app that revolutionizes how users book services and connect with professional cleaners, enhancing the cleaning experience for both clients and cleaners."
+    },
+    {
+        "id": 12,
+        "image": "/flyers/app/Jump Start.jpg",
+        "title": "ProfitMax",
+        "category": [
+            "App Development"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "conceptualized and implemented a user-friendly UI/UX design for a burger purchasing application, seamlessly blending creativity and functionality. The app, centered around the delightful experience of ordering burgers, features an intuitive interface that prioritizes user engagement. Leveraging my skills in UI/UX design and app development, I ensured a visually appealing and responsive design that enhances the overall user journey. The application not only streamlines the process of ordering burgers but also incorporates a visually appealing layout to stimulate user interaction. Through thoughtful design choices and meticulous attention to detail, the project not only met functional requirements but also delivered a delightful and enjoyable experience for users navigating the app."
+        ],
+        "challenge": {
+            "text1": "Launching ProfitMax presented several significant challenges. Firstly, creating a comprehensive platform that caters to the diverse financial needs of businesses demanded integration of various features, from financial analysis tools to investment portfolio management. Ensuring seamless communication between businesses and financial advisors was paramount, requiring the implementation of efficient channels for consultation, strategy development, and implementation.",
+            "text2": "Moreover, designing an intuitive and user-friendly interface was crucial for engaging both seasoned business owners and newcomers to financial management. Ensuring the security and privacy of sensitive financial information, such as revenue figures and profit margins, was another challenge we encountered. Implementing robust encryption methods and data protection measures was essential to safeguard business data and maintain trust in the platform.",
+            "text3": "Additionally, scalability was a key consideration in the development process to accommodate a growing number of business clients and expanding financial services without compromising platform performance. Furthermore, streamlining the onboarding process for businesses while maintaining quality standards posed a unique challenge. Developing comprehensive training resources and providing ongoing support were necessary to ensure that businesses were equipped with the necessary tools and knowledge to maximize profits effectively through the platform."
+        },
+        "solution": "To address the challenges faced in developing ProfitMax, we devised a comprehensive solution aimed at delivering a seamless and user-friendly app experience for financial profit maximization.",
+        "step1": "Embark on a transformative journey of financial discovery with ProfitMax Solutions. Navigating complexities, we unveil opportunities and tailor innovative solutions, guiding you to unparalleled success in maximizing your profits efficiently and effectively.",
+        "step2": "Prototype the future with precision and creativity at ProfitMax Solutions. We transform concepts into tangible realities, ensuring your vision evolves seamlessly into an innovative and functional prototype. Experience the power of financial profit maximization brought to life.",
+        "step3": "Test with confidence at ProfitMax Solutions. Our rigorous testing ensures seamless functionality, validating every aspect of your financial app for a flawless and reliable end product. Trust us to deliver excellence in every financial interaction.",
+        "step4": "Build your digital financial vision with ProfitMax Solutions. Our skilled team expertly transforms financial concepts into scalable, robust solutions, ensuring your project excels. We've successfully developed ProfitMax, a feature-rich app that revolutionizes how businesses manage finances and maximize profits, empowering them to achieve greater financial success with confidence."
+    },
+    {
+        "id": 10,
+        "image": "/images1/images2/5a.png",
+        "title": "Fresh fleeks",
+        "category": [
+            "UI/UX"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "UI/UX project centered around Fresh Fleeks, I aimed to create a visually engaging and user-friendly experience for users interacting with the platform. Employing a vibrant and intuitive design, the interface seamlessly guides users through the various features of Fresh Fleeks, ensuring an enjoyable and efficient navigation process. By prioritizing a clean layout, concise information architecture, and thoughtful user interactions, the design enhances the overall user experience. The project embodies a modern and fresh aesthetic to align with the brand identity of Fresh Fleeks, providing a cohesive and aesthetically pleasing digital environment for users."
+        ]
+    },
+    {
+        "id": 25,
+        "image": "/flyers/ecommerce/1.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 26,
+        "image": "/flyers/ecommerce/2.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 27,
+        "image": "/flyers/ecommerce/3.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 28,
+        "image": "/flyers/ecommerce/4.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 29,
+        "image": "/flyers/ecommerce/5.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 30,
+        "image": "/flyers/ecommerce/6.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 31,
+        "image": "/flyers/ecommerce/7.jpg",
+        "title": "Xenon",
+        "category": [
+            "E-Commerce"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 40,
+        "image": "/flyers/logo/One.png",
+        "modalImage": "/flyers/logo/OneModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 41,
+        "image": "/flyers/logo/Two.png",
+        "modalImage": "/flyers/logo/TwoModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 42,
+        "image": "/flyers/logo/Three.png",
+        "modalImage": "/flyers/logo/ThreeModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 43,
+        "image": "/flyers/logo/Four.png",
+        "modalImage": "/flyers/logo/FourModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 44,
+        "image": "/flyers/logo/Five.png",
+        "modalImage": "/flyers/logo/FiveModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 45,
+        "image": "/flyers/logo/Six.png",
+        "modalImage": "/flyers/logo/SixModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 46,
+        "image": "/flyers/logo/Seven.png",
+        "modalImage": "/flyers/logo/SevenModal.jpg",
+        "title": "Xenon",
+        "category": [
+            "Logo Design"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 61,
+        "image": "/flyers/social/Avante.jpg",
+        "title": "Xenon",
+        "category": [
+            "Social Media Marketing"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 62,
+        "image": "/flyers/social/Curtains.jpg",
+        "title": "Xenon",
+        "category": [
+            "Social Media Marketing"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 65,
+        "image": "/flyers/social/Space mobiles.jpg",
+        "title": "Xenon",
+        "category": [
+            "Social Media Marketing"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 66,
+        "image": "/flyers/social/Va Services.jpg",
+        "title": "Xenon",
+        "category": [
+            "Social Media Marketing"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 25,
+        "image": "/flyers/branding/AMM.png",
+        "title": "Xenon",
+        "category": [
+            "Branding"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 26,
+        "image": "/flyers/branding/Burj Al Amani.png",
+        "title": "Xenon",
+        "category": [
+            "Branding"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 25,
+        "image": "/flyers/branding/Dubai Curtains.png",
+        "title": "Xenon",
+        "category": [
+            "Branding"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 25,
+        "image": "/flyers/branding/Cyphion.png",
+        "title": "Xenon",
+        "category": [
+            "Branding"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 25,
+        "image": "/flyers/branding/Possible.jpg",
+        "title": "Xenon",
+        "category": [
+            "Branding"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    },
+    {
+        "id": 25,
+        "image": "/flyers/branding/Octanex.png",
+        "title": "Xenon",
+        "category": [
+            "Branding"
+        ],
+        "excerpt": "A quick view of industry specific problems solved with design by the awesome team at Keystroke.",
+        "body": [
+            "The design prioritizes seamless functionality and user-friendly interfaces to optimize the way users interact with the platform. Leveraging a clean and professional design language, the Xenon project ensures a visually cohesive and intuitive experience for users navigating through business-related tasks. With a focus on streamlining workflows and enhancing usability, the UI/UX design aims to elevate the efficiency and satisfaction of users engaging with the Xenon business application. The incorporation of strategic information architecture and visually appealing elements contributes to a sophisticated and user-centric digital environment tailored for effective business operations."
+        ]
+    }
+]

@@ -1,0 +1,29 @@
+// base
+@import "./base/variable.scss";
+@import "./base/global.scss";
+@import "./base/slider.scss";
+@import "./base/laptopSlider.scss";
+@import "./base/loader.scss";
+
+// components
+@import "./components/button.scss";
+@import "./components/bottomSection.scss";
+@import "./components/contactForm.scss";
+@import "./components/fixedButton.scss";
+@import "./components/fixedForm.scss";
+@import "./components/calendarComp.scss";
+@import "./components/accordion.scss";
+
+// layout
+@import "./layout/header.scss";
+@import "./layout/footer.scss";
+@import "./layout/hero-section.scss";
+@import "./layout/projects.scss";
+@import "./layout/stats.scss";
+@import "./layout/sales.scss";
+@import "./layout/timeline.scss";
+@import "./layout/pricingOne.scss";
+@import "./layout/testimonial.scss";
+@import "./layout/FAQs.scss";
+@import "./layout/privicyPolicy.scss";
+@import "./layout/calender.scss";

@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "title": "Standard",
+    "subtitle": "Large Team",
+    "category": [
+      "Social Media"
+    ],
+    "yprice": "(40,000 PKR)",
+    "yduration": "",
+    "mprice": "Rs. 30,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "30 Days Content",
+      "Stories",
+      "Keyword Research",
+      "2 Platforms (Facebook, Instagram)",
+      "Awareness Ads Campaign (Meta: Facebook, Instagram) ",
+      "Weekly/Monthly Reporting",
+      "30 Days Content Preparation",
+      "Stock Images",
+      "Premium Design"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Limited Time Offer",
+    "subtitle": "Large Team",
+    "category": [
+      "Social Media"
+    ],
+    "popular": "Limited Time Offer",
+    "yprice": "(45,000 PKR)",
+    "yduration": "",
+    "mprice": "Rs. 35,000/- ",
+    "mduration": "/monthly",
+    "facility": [
+      "30 Days Content",
+      "Stories",
+      "2 Awareness Ads Campaign (Ad Budget Included) (Meta: Facebook, Instagram) ",
+      "2 Platforms (Facebook, Instagram)",
+      "Weekly/Monthly Reporting",
+      "30 Days Content Preparation",
+      "Stock Images",
+      "Premium Design"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Premium",
+    "subtitle": "Large Team",
+    "category": [
+      "Social Media"
+    ],
+    "popular": false,
+    "yprice": "(60,000 PKR)",
+    "yduration": "",
+    "mprice": "Rs. 45,000/-  ",
+    "mduration": "/monthly",
+    "facility": [
+      "30 Days Content",
+      "Stories",
+      "Motion Graphics",
+      "Ads Management (Meta: Facebook, Instagram)",
+      "3 Platforms (Facebook, Instagram, TikTok)",
+      "Weekly/Monthly Reporting",
+      "30 Days Content Preparation",
+      "Stock Images",
+      "Premium Design"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Executive",
+    "subtitle": "Large Team",
+    "category": [
+      "Social Media"
+    ],
+    "popular": false,
+    "yprice": "(80,000 PKR)",
+    "yduration": "",
+    "mprice": "Rs. 65,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "30 Days Content",
+      "Stories",
+      "Motion Graphics",
+      "Ads Management (Meta: Facebook, Instagram)",
+      "5 Platforms (Facebook, Instagram, YouTube, TikTok, Twitter)",
+      "Weekly/Monthly Reporting",
+      "30 Days Content Preparation",
+      "Stock Images",
+      "Premium Design",
+      "Influencer Marketing",
+      "Blogger Content",
+      "Product Photography (Studio Level) free up to 3-5 Products"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "BASIC (Yearly)",
+    "subtitle": "",
+    "category": [
+      "Hosting"
+    ],
+    "yprice": "",
+    "yduration": "",
+    "mprice": "Rs. 10,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "Free Domain Name [.com only]",
+      "Host 1 Website",
+      "3 Sub Domains",
+      "2 GB SSD Disk Space",
+      "50 GB Monthly Transfer",
+      "Entry Power",
+      "PHP, Python, Node JS",
+      "5 MySQL Database",
+      "150 POP Email Accounts",
+      "Basic Protection",
+      "Website Builder",
+      "cPanel + Softaculous",
+      "Free SSL",
+      "Free Migration",
+      "Money Back Guarantee"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "PRO (Yearly)",
+    "subtitle": "",
+    "category": [
+      "Hosting"
+    ],
+    "yprice": "",
+    "yduration": "",
+    "mprice": "Rs. 40,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "Free Domain Name [.com only]",
+      "Host 6 Website",
+      "5 Sub Domains",
+      "5 GB SSD Disk Space",
+      "120 GB Monthly Transfer",
+      "Basic Power",
+      "PHP, Python, Node JS",
+      "35 MySQL Database",
+      "2500 POP Email Accounts",
+      "Proactive Defence",
+      "Website Builder",
+      "cPanel + Softaculous",
+      "Free SSL",
+      "Free Migration",
+      "Money Back Guarantee"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Standard (Yearly)",
+    "subtitle": "",
+    "category": [
+      "Hosting"
+    ],
+    "yprice": "",
+    "yduration": "",
+    "mprice": "Rs. 25,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "Free Domain Name [.com only]",
+      "Host 4 Website",
+      "3 Sub Domains",
+      "3 GB SSD Disk Space",
+      "100 GB Monthly Transfer",
+      "Micro Power",
+      "PHP, Python, Node JS",
+      "15 MySQL Database",
+      "800 POP Email Accounts",
+      "Basic Protection",
+      "Website Builder",
+      "cPanel + Softaculous",
+      "Free SSL",
+      "Free Migration",
+      "Money Back Guarantee"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Standard",
+    "subtitle": "",
+    "category": [
+      "Web Development"
+    ],
+    "yprice": "(50,000 PKR)",
+    "yduration": "()",
+    "mprice": "Rs. 40,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "Premium design template",
+      "Color theme of your choice",
+      "Custom graphics included",
+      "Banner design",
+      "User friendly",
+      "Forms Included",
+      "Fully Responsive",
+      "Fast Loading",
+      "3 Months Customer Support",
+      "Domain (not Included)",
+      "Hosting (not Included)"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Limited Time Offer",
+    "subtitle": "",
+    "category": [
+      "Web Development"
+    ],
+    "popular": "limited time offer",
+    "yprice": "(40,000 PKR)",
+    "yduration": "()",
+    "mprice": "Rs. 30,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "Premade standard design template",
+      "Color theme of your choice",
+      "Forms Included",
+      "Fully Responsive",
+      "Fast Loading",
+      "Domain included (.com)",
+      "Hosting Included",
+      "SSL Security",
+      "3 Months Customer Support"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Premium",
+    "subtitle": "",
+    "category": [
+      "Web Development"
+    ],
+    "yprice": "(65,000 PKR)",
+    "yduration": "()",
+    "mprice": "Rs. 50,000/-",
+    "mduration": "/monthly",
+    "facility": [
+      "Premium design template",
+      "Product uploading",
+      "Speed optimization",
+      "Color theme of your choice",
+      "Custom graphics included",
+      "Banner design",
+      "User friendly",
+      "Forms Included",
+      "Fully Responsive",
+      "Fast Loading",
+      "3 Months Customer Support",
+      "Domain (not Included)",
+      "Hosting (not Included)"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Custom Pakage",
+    "subtitle": "",
+    "category": [
+      "Web Development"
+    ],
+    "yprice": "",
+    "yduration": "()",
+    "mprice": "Get Quote",
+    "mduration": "/monthly",
+    "facility": [
+      "Premium custom design",
+      "Stock images",
+      "Business email",
+      "SSL Security",
+      "Product uploading",
+      "Speed optimization",
+      "Color theme of your choice",
+      "Custom graphics included",
+      "Banner design",
+      "User friendly",
+      "Forms Included",
+      "Fully Responsive",
+      "Fast Loading",
+      "3 Months Customer Support",
+      "Domain (Included)",
+      "Hosting (Included)"
+    ]
+  }
+]
