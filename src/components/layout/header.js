@@ -1,4 +1,4 @@
-import mainLogo from "../../Assests/images/logo-cyphion.png";
+import mainLogo from "../../Assests/Logos/main_logo.svg";
 
 import { useEffect, useRef, useState } from "react";
 import { RxCross2 } from "react-icons/rx";
@@ -90,7 +90,7 @@ const Header = ({ setActiveName }) => {
         }`}
     >
       <div className="mr-5 head-logo" onClick={() => { scrollToDiv("hero-section"); setShowNavbar(false); setActiveName("") }}>
-        <Link to="/"> <img src={mainLogo} alt="Cyphion Logo" className="cursor-pointer head-logo-img" /></Link>
+        <Link to="/"> <img src={mainLogo} alt="GeekSouq Logo" className="cursor-pointer head-logo-img" /></Link>
 
       </div>
       <div className={`${showNavbar ? "mobileMenu" : "navMenu"}  transtionAnima `} ref={dropdownRef}>

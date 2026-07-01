@@ -14,7 +14,7 @@ const testimonialsData = [
   {
     name: "Ali Raza",
     review:
-      "I have to leave a review for Cyphion. The service I received was over the top notch quality. I explained my mission and vision and they worked and worked through all of my revisions until I was happy. Thank you for your time as a patient with all the support.",
+      "I have to leave a review for GeekSouq. The service I received was over the top notch quality. I explained my mission and vision and they worked and worked through all of my revisions until I was happy. Thank you for your time as a patient with all the support.",
   },
   {
     name: "Jabar",

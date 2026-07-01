@@ -13,7 +13,7 @@ function PrivicyPolicy() {
         </p>
         <div className="rows">
           <p className="heading-privcy">Refund Policy</p>
-          <p className="text-justify">In any occasion, any funds deposited will not be liable for a refund if the initial design and concepts (after delivery) are approved, or a change is asked for unless Softlogic cancels or ends your Contract for a reason other than your breach or non-execution.
+          <p className="text-justify">In any occasion, any funds deposited will not be liable for a refund if the initial design and concepts (after delivery) are approved, or a change is asked for unless GeekSouq cancels or ends your Contract for a reason other than your breach or non-execution.
 
             All requests for refund will be as per the following arrangement:
 
@@ -23,7 +23,7 @@ function PrivicyPolicy() {
 
             On the off chance that demand for refund is made before the delivery of initial design concepts, then you would qualify for a full refund (less 10% administration and preparing charge). <br /><br />
 
-            Once login credentials for a project have been delivered to the client, Softlogic maintains a strict policy against any refunds or chargebacks. The delivery of login credentials signifies the completion and fulfilment of the contracted services, and as such, Softlogic will not entertain requests for refunds or initiate chargeback proceedings. <br /><br />
+            Once login credentials for a project have been delivered to the client, GeekSouq maintains a strict policy against any refunds or chargebacks. The delivery of login credentials signifies the completion and fulfilment of the contracted services, and as such, GeekSouq will not entertain requests for refunds or initiate chargeback proceedings. <br /><br />
 
             By engaging in our services, clients acknowledge and accept the terms of this Refund and Chargeback Policy. This policy is designed to protect the interests of both parties involved and to maintain the integrity of our business practices.
 
@@ -31,23 +31,23 @@ function PrivicyPolicy() {
 
             No request for refund will be entertained if the customer goes unresponsive at any point of time for 5 working days.
 
-            All refund request should be made to the support department. softlogicapp.com reserves the right to approve/reject any and all refund requests based on an individual case to case premise. <br /><br />
+            All refund request should be made to the support department. geeksouq.com reserves the right to approve/reject any and all refund requests based on an individual case to case premise. <br /><br />
 
-            All requests for refund must be communicated to the support department. softlogicapp.com, in light of the infringement of your user agreement reserves all authority to affirm/object your solicitation on an individual case to case premise.
+            All requests for refund must be communicated to the support department. geeksouq.com, in light of the infringement of your user agreement reserves all authority to affirm/object your solicitation on an individual case to case premise.
 
-            For Softlogic /Custom bundles, refund will be apply just the same as on the single packages.
+            For GeekSouq /Custom bundles, refund will be apply just the same as on the single packages.
 
             For instance, in the event that you request for a logo and web design and approve of the logo, you are eligible for the refund of the website service at the time of initial design only.<br /><br />
 
             A refund request should have a legitimate reason which must be qualified against the outline brief and client input for revisions. Unless an idea has not been composed as per brief, a refund will not be approved however discount won’t be given however further revisions will be provided until you are satisfied.<br /><br />
 
-            It is also to be noted that, under any circumstances, both parties (Softlogic & Client) agree not to attack/criticize each other and any of its employee, associate/s or partner/s publicly (on public forums, blogs, social networks etc.) at any given time during or subsequent to contract period. Similarly both parties agree not to talk on forums, blogs, community groups or any social media in a way which brings bad name to either party or any of its employee, associate or partner. In case of breach, the breaching party would have to pay a reasonable compensation decided by the non-breaching party as damages. <br /><br />
+            It is also to be noted that, under any circumstances, both parties (GeekSouq & Client) agree not to attack/criticize each other and any of its employee, associate/s or partner/s publicly (on public forums, blogs, social networks etc.) at any given time during or subsequent to contract period. Similarly both parties agree not to talk on forums, blogs, community groups or any social media in a way which brings bad name to either party or any of its employee, associate or partner. In case of breach, the breaching party would have to pay a reasonable compensation decided by the non-breaching party as damages. <br /><br />
 
-            Money Back Guarantee depends on that the request is set in accordance with some basic honesty. Where a client has placed design orders with more than one agency for the same job, with the intention of claiming a refund, Softlogic does not consider this to be good faith. In such instances, we reserve the right to<br /><br />
+            Money Back Guarantee depends on that the request is set in accordance with some basic honesty. Where a client has placed design orders with more than one agency for the same job, with the intention of claiming a refund, GeekSouq does not consider this to be good faith. In such instances, we reserve the right to<br /><br />
 
             All design jobs require client input before finishing the design which is why it is requested that the customer is active throughout the process and gives feedback in order to get the required results. <br /><br />
 
-            100% unique design guarantee qualifies you for a new logo if the logo designed by Softlogic is found to be considerably similar to another design that already exists. Any likeness to a current outline will be just a fortuitous event and Softlogic won’t acknowledge any responsibility or claim of any compensation in such a case. It is the client’s responsibility to get their artwork copyrighted.</p>
+            100% unique design guarantee qualifies you for a new logo if the logo designed by GeekSouq is found to be considerably similar to another design that already exists. Any likeness to a current outline will be just a fortuitous event and GeekSouq won’t acknowledge any responsibility or claim of any compensation in such a case. It is the client’s responsibility to get their artwork copyrighted.</p>
 
           <p className="heading-privcy">How To Claim Your Refund</p>
 
@@ -60,17 +60,17 @@ function PrivicyPolicy() {
 
             • ii. Live Chat.<br />
 
-            • iii. Email. (info@softlogicapp.com)<br />
+            • iii. Email. (info@geeksouq.com)<br />
 
             We will try to resolve your query and concern in light of our revision policy immediately or else will email you a refund request approval from our refund department.<br /><br />
 
-            After the refund, the rights to your design would be transferred to Softlogic and you would not legally be allowed to display any version of the design sent by the company.<br /><br />
+            After the refund, the rights to your design would be transferred to GeekSouq and you would not legally be allowed to display any version of the design sent by the company.<br /><br />
 
-            1. Since the rights to design would now be transferred to Softlogic , you concur that you will have no right (immediate or circuitous) to use any reaction or other substance, work item or media, nor will you have any ownership interest for or to the same.<br /><br />
+            1. Since the rights to design would now be transferred to GeekSouq , you concur that you will have no right (immediate or circuitous) to use any reaction or other substance, work item or media, nor will you have any ownership interest for or to the same.<br /><br />
 
-            2. Working in a joint effort with the Government Copyright Agencies Softlogic would share Copyright Acquisition data for the refunded outlines that would confine the re-utilization of the designs as original designs in the future.<br /><br />
+            2. Working in a joint effort with the Government Copyright Agencies GeekSouq would share Copyright Acquisition data for the refunded outlines that would confine the re-utilization of the designs as original designs in the future.<br /><br />
 
-            If you have any questions or concerns about our Refund Policy, please get in touch with us by clicking here (info@softlogicapp.com).</p>
+            If you have any questions or concerns about our Refund Policy, please get in touch with us by clicking here (info@geeksouq.com).</p>
 
           <p className="heading-privcy">My Account</p>
 
@@ -116,7 +116,7 @@ function PrivicyPolicy() {
 
             Correspondence Policy
             <br /><br />
-            YOU concur that Softlogic is not at risk for any correspondence from email address (es) other than the ones took after by our own particular area i.e. “info@softlogicapp.com” or/and any toll free number that is not specified on our site. Softlogic ought not be considered in charge of any damage(s) brought about by such correspondence. We just assume liability of any correspondence through email address (es) under our own space name or/and by means of toll free number i.e. as of now specified on Softlogic Website.
+            YOU concur that GeekSouq is not at risk for any correspondence from email address (es) other than the ones took after by our own particular area i.e. “info@geeksouq.com” or/and any toll free number that is not specified on our site. GeekSouq ought not be considered in charge of any damage(s) brought about by such correspondence. We just assume liability of any correspondence through email address (es) under our own space name or/and by means of toll free number i.e. as of now specified on GeekSouq Website.
 
             Money Back Guarantee<br /><br />
 
@@ -124,7 +124,7 @@ function PrivicyPolicy() {
 
             100% Unique Design Guarantee<br /><br />
 
-            At Softlogic we promise that all of our logos are produced using scratch. We will provide you a logo that is adept and in complete compliance with your design brief.</p>
+            At GeekSouq we promise that all of our logos are produced using scratch. We will provide you a logo that is adept and in complete compliance with your design brief.</p>
 
           <p className="heading-privcy">Note:</p>
           <p className="text-justify">If a customer does not respond for 3 weeks after onboarding, then their agreement will be terminated and if the customer wants to reactivate their agreement, they have to pay 25% (as a penalty) of the total amount for the project.</p>

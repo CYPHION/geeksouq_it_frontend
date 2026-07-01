@@ -10,15 +10,15 @@ $aspectRatio3: 33%;
 $aspectRatio4: 1000%;
 $notchWidth: 14%;
 
-// colors
-$primary-gradient: linear-gradient(270deg, #00bfff 0%, #005aff 100%);
+// colors (extracted from the GeekSouq logo gradient: blue -> purple -> magenta)
+$primary-gradient: linear-gradient(270deg, #3d9bd6 0%, #8b3e8f 50%, #ec2788 100%);
 
-$primary-main: rgba(0, 90, 255, 1);
-$primary-info: rgba(0, 191, 255, 1);
-$secondary-main: #172121;
-$tertiary-main: #07b1fe;
+$primary-main: rgba(139, 62, 143, 1);
+$primary-info: rgba(236, 39, 136, 1);
+$secondary-main: #3a1f5c;
+$tertiary-main: #ec2788;
 $warning-main: #f59e0b;
-$purple: #4133b7;
+$purple: #8b3e8f;
 $gray-light: rgb(224, 224, 224);
 $secondary-info: #8b9090;
 

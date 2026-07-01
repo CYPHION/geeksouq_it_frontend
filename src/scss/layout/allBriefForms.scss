@@ -1,3 +1,5 @@
+@import "../base/variable.scss";
+
 .all-forms {
     position: relative;
 
@@ -53,7 +55,7 @@
 
             .admin-verify {
                 width: 15%;
-                background-color: #427dec;
+                background-color: $primary-main;
                 color: white;
                 border: none;
                 padding: 10px;
@@ -62,7 +64,7 @@
             }
 
             .admin-verify:hover {
-                background-color: #15346d;
+                background-color: darken($primary-main, 15%);
             }
         }
     }
