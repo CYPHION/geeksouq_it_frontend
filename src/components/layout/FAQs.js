@@ -18,7 +18,7 @@ function FAQs() {
           our services, processes, and what to expect when working with us. If
           you have any additional questions or need further clarification,
           please don't hesitate to contact us us via phone (307) 417-0652 or
-          email info@Softlogicapp.com. Get in touch with one of the leading
+          email info@geeksouq.com. Get in touch with one of the leading
           Mobile App Developers for exceptional services.
         </p>
         <div className="list">

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import toast from "react-hot-toast";
-import mainLogo from "src/Assests/icons/Softlogic-Favicon.png";
+import mainLogo from "src/Assests/icons/GeekSouq-Favicon.png";
 import { API } from "src/network/API";
 import { URL } from "src/network/httpService";
 import 'src/scss/layout/allBriefForms.scss';

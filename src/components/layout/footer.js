@@ -7,7 +7,7 @@ import discover from '../../Assests/icons/discover-svgrepo-com.svg'
 import masterCard from '../../Assests/icons/mastercard-svgrepo-com.svg'
 import visa from '../../Assests/icons/visa-logo-svgrepo-com.svg'
 import wire from '../../Assests/icons/wire-transfer-1.svg'
-import logo from '../../Assests/images/logo-cyphion.png'
+import logo from '../../Assests/Logos/footer_logo.png'
 
 
 const Footer = ({ setActiveName }) => {
@@ -61,7 +61,7 @@ const Footer = ({ setActiveName }) => {
 
                     <div className='topDiv d-flex justify-content-between '>
                         <div >
-                            <img src={logo} loading='lazy' />
+                            <img src={logo} alt="GeekSouq Logo" loading='lazy' />
                             <p className='py-10  fs-20'>
                                 Single to manage all your <br />     businesses
                             </p>
@@ -154,7 +154,7 @@ const Footer = ({ setActiveName }) => {
                     <div className='bottom-div d-flex justify-content-between align-items-center '>
                         <span>
                             {/* <p>© 2024 octanexdigitalllc.com. All rights reserved.</p> */}
-                            <p className='text-center'>Copyright © Cyphion (Private) Limited All rights reserved {(new Date()).getFullYear()}</p>
+                            <p className='text-center'>Copyright © GeekSouq (Private) Limited All rights reserved {(new Date()).getFullYear()}</p>
                         </span>
 
                         {/* <span className='d-flex gap-8 tern' onClick={onRouteChange}>

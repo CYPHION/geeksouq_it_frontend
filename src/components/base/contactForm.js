@@ -47,7 +47,7 @@ function ContactForm({ onSubmit, isLoading, setIsLoading, setError, setFormdata,
                         </div>
                         <div class="email">
                             <label for="email_input" style={{ color: 'white' }}>Email</label>
-                            <input type="email" placeholder="pat@cyphion.dev" name="email" id="email_input" value={formdata.email} onChange={e => handleChange('email', e.target.value)} className={error?.email ? 'error' : ''} />
+                            <input type="email" placeholder="pat@geeksouq.dev" name="email" id="email_input" value={formdata.email} onChange={e => handleChange('email', e.target.value)} className={error?.email ? 'error' : ''} />
                         </div>
                     </div>
                     <div class="phoneNao">
