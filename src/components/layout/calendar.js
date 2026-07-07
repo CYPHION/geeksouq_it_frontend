@@ -157,7 +157,7 @@ function Calendar() {
           </p>
           <p className="mt-10">We've received your inquiry and will be in touch shortly.  If you'd like to speak with us right away, just give us a call.</p>
           <button className="mt-10 call-btn" >
-            <a href="tel:(415) 907-4572" >
+            <a href="tel:+971568761752" >
               Call Us
             </a>
           </button>

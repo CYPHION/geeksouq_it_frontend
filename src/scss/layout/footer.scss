@@ -8,6 +8,22 @@
     rgba(139, 62, 143, 1) 59%,
     rgba(61, 155, 214, 1) 95%
   );
+  .contact-info a {
+    color: inherit;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+  .social-links a {
+    color: inherit;
+    transition: color 0.3s;
+
+    // brand colors per platform
+    &.facebook:hover {
+      color: #1877f2;
+    }
+  }
   .inner-div {
     overflow: hidden;
     color: $white;

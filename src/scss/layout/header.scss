@@ -236,6 +236,11 @@
   .primary-button {
     border: 2px solid $tertiary-main;
     padding: 4px 15px;
+    color: #fff ;
+
+    .phoneIco{
+      margin-right: 0.2rem;
+    }
 
     @media only screen and (min-width: 767px) and (max-width: 991px) {
       font-size: 7px;
@@ -244,6 +249,7 @@
       .phoneIco {
         width: 12px;
         height: 12px;
+
       }
     }
   }

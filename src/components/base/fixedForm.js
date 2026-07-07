@@ -104,7 +104,7 @@ function FixedForm({ setOpen, data }) {
           <RxCross2 onClick={() => { setOpen(false); setFormdata(initialData) }} size={24} style={{ float: 'right', marginRight: '10px', cursor: 'pointer' }} />
           <IoIosCheckmarkCircleOutline size={100} className="checkmark-icon" />
           <p className="thankyou">THANK YOU</p>
-          <p className="infoText">We have successfully received your inquiry. One of our representative will get back to you shortly. In case if you have any further queries you can directly contact us at info@softlogicapp.com or call us at  (307) 417-0652.</p>
+          <p className="infoText">We have successfully received your inquiry. One of our representative will get back to you shortly. In case if you have any further queries you can directly contact us at Info@geeksouq.com or call us at (+971) 56 876 1752.</p>
         </div>
       }
 
