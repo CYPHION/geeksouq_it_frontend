@@ -1,5 +1,7 @@
 import { useRef, useState } from 'react'
 import toast from 'react-hot-toast'
+import { FaFacebook } from 'react-icons/fa'
+import { FiClock, FiMail, FiMapPin, FiPhone } from 'react-icons/fi'
 import { Link } from 'react-router-dom'
 import { API } from 'src/network/API'
 import american from '../../Assests/icons/american-express-svgrepo-com.svg'
@@ -116,7 +118,7 @@ const Footer = ({ setActiveName }) => {
                             </p>
                         </div>
                         <div>
-                            <div>
+                            {/* <div>
                                 <p className='fs-24 py-24'>
                                     Get Started
                                 </p>
@@ -124,13 +126,20 @@ const Footer = ({ setActiveName }) => {
                                     Start a Project<br />
                                     Schedule a free call
                                 </p>
-                            </div>
+                            </div> */}
                             <div>
                                 <p className='fs-24 py-24'>Contact Us</p>
-                                {/* <p className='fs-18 py-16'>info@softlogicapp.com</p> */}
-                                <p className='fs-18 py-16'>+923402804201</p>
-                                {/* <p className='fs-18 py-16'>312 W. 2nd St #2085 Casper,<br /> WY 82601 United States</p> */}
-                                <p className='fs-18 py-16'>Mezzenine no.103, Taj Mahal centre,<br /> Block no.1, KDAscheme no.24,<br /> Gulshan-e-Iqbal, Karachi, Pakistan.</p>
+                                <div className='fs-18 py-16 l-h contact-info'>
+                                    <a href="tel:+971524821958" className='d-flex align-items-center gap-8'><FiPhone /> +971 52 482 1958</a>
+                                    <a href="tel:+971553983008" className='d-flex align-items-center gap-8'><FiPhone /> +971 55 398 3008</a>
+                                    <a href="tel:+971568761752" className='d-flex align-items-center gap-8'><FiPhone /> +971 56 876 1752</a>
+                                    <a href="mailto:Info@geeksouq.com" className='d-flex align-items-center gap-8'><FiMail /> Info@geeksouq.com</a>
+                                </div>
+                                <p className='fs-18 py-16 d-flex align-items-center gap-8'><FiMapPin /> <span>Sharjah Media City (Shams),<br /> Sharjah, UAE</span></p>
+                                <p className='fs-18 py-16 d-flex align-items-center gap-8'><FiClock /> <span>Opening Hours:<br /> Mon - Sat: 09.00 AM - 06.00 PM</span></p>
+                                <p className='fs-18 py-16 social-links'>
+                                    <a href="https://www.facebook.com/profile.php?id=61591441683435" target="_blank" rel="noreferrer" aria-label="Facebook" className='facebook'><FaFacebook size={28} /></a>
+                                </p>
                                 <div className='logos-div'>
                                     <span className='logo-span'>
                                         <img src={visa} alt='social Logo' className='socialIcons' loading='lazy' />
@@ -157,10 +166,11 @@ const Footer = ({ setActiveName }) => {
                             <p className='text-center'>Copyright © GeekSouq (Private) Limited All rights reserved {(new Date()).getFullYear()}</p>
                         </span>
 
-                        {/* <span className='d-flex gap-8 tern' onClick={onRouteChange}>
+                        <span className='d-flex gap-8 tern contact-info' onClick={onRouteChange}>
+                            <Link to="/faq">FAQ</Link>
                             <Link to="/terms-condition">Terms & Conditions</Link>
                             <Link to="/privacy-policy">Privacy Policy</Link>
-                        </span> */}
+                        </span>
                         {/* <img src={logo} className='abs-logo' loading='lazy' /> */}
                     </div>
                 </div>

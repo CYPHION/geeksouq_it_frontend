@@ -56,7 +56,7 @@ function PrivicyPolicy() {
 
             1. Specify your concern and claim your refund through any of the following three modes :-<br /><br />
 
-            • i. Toll free # (307) 417-0652<br />
+            • i. Phone # (+971) 56 876 1752<br />
 
             • ii. Live Chat.<br />
 

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { RxCross2 } from "react-icons/rx";
 import { Link } from "react-router-dom";
 import hambugerIcon from "../../Assests/icons/hamburger-s.svg";
+import phoneIcon from "../../Assests/icons/fi-ss-phone-call.svg";
 import seoIcon from "../../Assests/icons/seo.svg";
 import webppIcon from "../../Assests/icons/webAppDev.svg";
 
@@ -256,12 +257,12 @@ const Header = ({ setActiveName }) => {
             </li> */}
           </ul>
         </div>
-        {/* <div className={`${showNavbar ? "btnContact" : "ml-16 hide-btn"}  transtion-05`}>
-          <a href="tel:(307) 417-0652" className="primary-button d-flex align-items-center flex-row justify-content-around">
+        <div className={`${showNavbar ? "btnContact" : "ml-16 hide-btn"}  transtion-05`}>
+          <a href="tel:+971568761752" className="primary-button d-flex align-items-center flex-row justify-content-around">
             <img src={phoneIcon} alt="phoneIcon" className="phoneIco" loading='lazy' />
-            (307) 417-0652
+             {' '} +971 56 876 1752
           </a>
-        </div> */}
+        </div>
       </div>
 
       <div onClick={handleShowNavbar} className="mobile-menu">

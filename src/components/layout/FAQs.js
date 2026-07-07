@@ -17,7 +17,7 @@ function FAQs() {
           We've compiled a list of common questions our clients often ask about
           our services, processes, and what to expect when working with us. If
           you have any additional questions or need further clarification,
-          please don't hesitate to contact us us via phone (307) 417-0652 or
+          please don't hesitate to contact us us via phone (+971) 56 876 1752 or
           email info@geeksouq.com. Get in touch with one of the leading
           Mobile App Developers for exceptional services.
         </p>
