@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Limage6 from 'src/Assests/hero-section/12.png'
 import image6 from 'src/Assests/hero-section/9.png'
 import FixedForm from '../base/fixedForm'
+import Seo from '../base/seo'
 import PricingOne from './PricingOne'
 import Calendar from './calendar'
 import HeroSection from './hero-section'
@@ -36,6 +37,7 @@ const Home = ({ activeName }) => {
 
     return (
         <div >
+            <Seo />
             {open && <FixedForm setOpen={setOpen} data={data} />}
             <HeroSection laptop={Limage6} mob={image6} />
             <Projects />

@@ -1,8 +1,14 @@
 import BottomSection from "../base/bottomSection"
+import Seo from "../base/seo"
 
 function TermsAndCondition() {
   return (
     <>
+      <Seo
+        title="Terms and Conditions"
+        path="/terms-condition"
+        description="Read the terms and conditions that govern the use of GeekSouq's services, including payments, revisions, refunds and delivery policies."
+      />
       <div className="privicy d-flex flex-column align-items-center">
         <div className="privicy-heading w-100">
           <p className="privcy-text">Terms and Conditions</p>
