@@ -3,6 +3,7 @@ import toast from 'react-hot-toast';
 import 'src/scss/layout/cwForm.scss';
 import { generateAndSendPDF } from 'src/utils/functions';
 import InputField from '../base/inputField';
+import Seo from '../base/seo';
 import TextArea from '../base/textArea';
 
 const ContentWritingForm = () => {
@@ -121,6 +122,11 @@ const ContentWritingForm = () => {
     };
     return (
         <div className='cw-form'>
+            <Seo
+                title="Content Writing Questionnaire"
+                path="/content-writing-form"
+                description="What do you want your content to achieve? Fill out GeekSouq's content writing questionnaire and let us help you get there."
+            />
             <div className='cw-form-info'>
                 <h1 className='heading'>Content Writing Questionnaire</h1>
                 <p className='text'>What do you want your content to achieve? Let us help you get there</p>

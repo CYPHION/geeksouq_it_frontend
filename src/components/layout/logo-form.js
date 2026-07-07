@@ -1,5 +1,6 @@
 import 'src/scss/layout/logoForm.scss'
 import InputField from "../base/inputField"
+import Seo from '../base/seo'
 import TextArea from '../base/textArea'
 //Font based
 import FontBased2 from 'src/Assests/logo-images/font-based/image 19.png'
@@ -280,6 +281,11 @@ export const LogoFrom = () => {
 
     return (
         <div className='form'>
+            <Seo
+                title="Logo Design Questionnaire"
+                path="/logo-form"
+                description="Tell us about your brand — fill out GeekSouq's logo design questionnaire and we'll create a logo that tells your story."
+            />
             <div className='form-info'>
                 <h1 className='heading'>Logo Design Questionnaire</h1>
                 <p className='text'>Tell us about your brand, and we'll create a logo that tells your story</p>

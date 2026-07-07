@@ -3,6 +3,7 @@ import toast from "react-hot-toast";
 import "src/scss/layout/smmForm.scss";
 import { generateAndSendPDF } from "src/utils/functions";
 import InputField from "../base/inputField";
+import Seo from "../base/seo";
 import TextArea from "../base/textArea";
 
 const SMMForm = () => {
@@ -71,6 +72,11 @@ const SMMForm = () => {
 
     return (
         <div className='smm-form'>
+            <Seo
+                title="Social Media Questionnaire"
+                path="/smm-form"
+                description="Help us understand your audience — fill out GeekSouq's social media questionnaire and we'll create a strategy that connects."
+            />
             <div className='smm-form-info'>
                 <h1 className='heading'>Social Media Questionnaire</h1>
                 <p className='text'>Help us understand your audience and we'll create a social media strategy that connects</p>

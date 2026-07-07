@@ -1,8 +1,14 @@
 import BottomSection from "../base/bottomSection"
+import Seo from "../base/seo"
 
 function PrivicyPolicy() {
   return (
     <>
+      <Seo
+        title="Privacy Policy"
+        path="/privacy-policy"
+        description="Learn how GeekSouq handles your personal information, and review our refund and revision policies."
+      />
       <div className="privicy d-flex flex-column align-items-center">
         <div className="privicy-heading w-100">
           <p className="privcy-text">Privay Policy</p>

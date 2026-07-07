@@ -4,6 +4,7 @@ import mainLogo from "src/Assests/icons/GeekSouq-Favicon.png";
 import { API } from "src/network/API";
 import { URL } from "src/network/httpService";
 import 'src/scss/layout/allBriefForms.scss';
+import Seo from "../base/seo";
 import Table from "../base/Table";
 export const AllBriefForms = () => {
     const [isVerified, setIsVerified] = useState(false)
@@ -122,6 +123,7 @@ export const AllBriefForms = () => {
 
     return (
         <div className="all-forms" onSubmit={verifyAdmin}>
+            <Seo title="Admin Portal" path="/admin-forms" noIndex />
             <Table columns={columns} data={briefForms} />
             <div className={`admin-modal ${isVerified ? 'verified' : ''}`}>
                 <img src={mainLogo} className='admin-logo' />

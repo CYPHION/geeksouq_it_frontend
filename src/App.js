@@ -22,9 +22,12 @@ function App() {
   const [isLoading, setIsloading] = useState(true)
 
   useEffect(() => {
-    setTimeout(() => {
+    // Keep the splash short: the whole app stays display:none until it ends,
+    // so every extra millisecond here directly delays LCP (Core Web Vitals).
+    const timer = setTimeout(() => {
       setIsloading(false)
-    }, 3500);
+    }, 1000);
+    return () => clearTimeout(timer);
   }, [])
   return (
     <>

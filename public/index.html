@@ -7,7 +7,47 @@
   <link rel="icon" href="%PUBLIC_URL%/favicon.svg" type="image/svg+xml" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#8b3e8f" />
-  <!-- <meta name="description" content="Web site created using create-react-app" /> -->
+
+  <!-- Default SEO tags. data-rh="true" lets react-helmet-async replace these per route at runtime.
+       No static canonical/og:url here: serving a homepage canonical on every route would make search
+       engines treat all pages as duplicates of the homepage. Per-route values are injected at runtime. -->
+  <meta name="description" data-rh="true"
+    content="GeekSouq is a software agency offering web development, mobile apps, SEO, social media marketing, logo design and content writing services." />
+  <meta property="og:type" content="website" data-rh="true" />
+  <meta property="og:site_name" content="GeekSouq" data-rh="true" />
+  <meta property="og:title" content="GeekSouq | Web Development & Digital Marketing Agency" data-rh="true" />
+  <meta property="og:description" data-rh="true"
+    content="GeekSouq is a software agency offering web development, mobile apps, SEO, social media marketing, logo design and content writing services." />
+  <meta property="og:image" content="https://geeksouq.com/logo512.png" data-rh="true" />
+  <meta name="twitter:card" content="summary" data-rh="true" />
+  <meta name="twitter:title" content="GeekSouq | Web Development & Digital Marketing Agency" data-rh="true" />
+  <meta name="twitter:description" data-rh="true"
+    content="GeekSouq is a software agency offering web development, mobile apps, SEO, social media marketing, logo design and content writing services." />
+  <meta name="twitter:image" content="https://geeksouq.com/logo512.png" data-rh="true" />
+
+  <!-- Speeds up loading of the Poppins font imported in global.scss -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "GeekSouq",
+      "url": "https://geeksouq.com",
+      "logo": "https://geeksouq.com/logo512.png",
+      "email": "info@geeksouq.com",
+      "telephone": "+971568761752",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+971 56 876 1752",
+        "contactType": "customer service",
+        "email": "info@geeksouq.com"
+      }
+    }
+  </script>
+
   <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
   <!--
       manifest.json provides metadata used when your web app is installed on a
@@ -23,7 +63,7 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-  <title>GeekSouq</title>
+  <title>GeekSouq | Web Development &amp; Digital Marketing Agency</title>
 </head>
 
 <body>

@@ -3,6 +3,7 @@ import toast from "react-hot-toast";
 import "src/scss/layout/seoForm.scss";
 import { generateAndSendPDF } from 'src/utils/functions';
 import InputField from "../base/inputField";
+import Seo from "../base/seo";
 import TextArea from '../base/textArea';
 
 const SeoForm = () => {
@@ -75,6 +76,11 @@ const SeoForm = () => {
 
     return (
         <div className='seo-form'>
+            <Seo
+                title="SEO Questionnaire"
+                path="/seo-form"
+                description="Help us understand your goals — fill out GeekSouq's SEO questionnaire and we'll develop a custom SEO strategy for your business."
+            />
             <div className='seo-form-info'>
                 <h1 className='heading'>SEO Questionnaire</h1>
                 <p className='text'>Help us understand your goals and we'll develop a custom SEO strategy</p>

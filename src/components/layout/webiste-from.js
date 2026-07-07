@@ -6,6 +6,7 @@ import toast from "react-hot-toast";
 import { generateAndSendPDF } from "src/utils/functions";
 import Checkbox from "../base/checkbox";
 import InputField from "../base/inputField";
+import Seo from "../base/seo";
 import TextArea from "../base/textArea";
 const initialData = {
     contactName: '',
@@ -126,6 +127,11 @@ const WebsiteForm = () => {
 
     return (
         <div className="web-form" >
+            <Seo
+                title="Website Design Questionnaire"
+                path="/website-form"
+                description="Tell us your vision for your website — fill out GeekSouq's website design questionnaire and we'll help make it a reality."
+            />
             <div className="web-form-info">
                 <h1 className="heading">Website Design Questionnaire</h1>
                 <p className="text">What's your vision for your website? Let us help you make it a reality</p>

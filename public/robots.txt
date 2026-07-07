@@ -1,3 +1,8 @@
 # https://www.robotstxt.org/robotstxt.html
+# /admin-forms is deliberately NOT disallowed here: blocking it would stop
+# crawlers from ever seeing its noindex meta tag (and would publicly
+# advertise the admin URL). The page itself carries noindex, nofollow.
 User-agent: *
 Disallow:
+
+Sitemap: https://geeksouq.com/sitemap.xml

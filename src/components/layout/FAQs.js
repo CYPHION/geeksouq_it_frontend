@@ -1,4 +1,5 @@
 import BottomSection from "../base/bottomSection";
+import Seo from "../base/seo";
 import data from "../../data/faqs.json";
 import { useEffect } from "react";
 
@@ -8,6 +9,11 @@ function FAQs() {
   }, []);
   return (
     <>
+      <Seo
+        title="Frequently Asked Questions"
+        path="/faq"
+        description="Answers to common questions about GeekSouq's services, processes, revisions, refunds and what to expect when working with us."
+      />
       <div className="faqs d-flex flex-column align-items-center" id="faqs">
         <div className="faqs-heading">
           <p className="faq-text">FAQ'S</p>
