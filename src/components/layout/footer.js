@@ -130,10 +130,10 @@ const Footer = ({ setActiveName }) => {
                             <div>
                                 <p className='fs-24 py-24'>Contact Us</p>
                                 <div className='fs-18 py-16 l-h contact-info'>
+                                    <a href="tel:+971568761752" className='d-flex align-items-center gap-8'><FiPhone /> +971 56 876 1752</a>
                                     <a href="tel:+971524821958" className='d-flex align-items-center gap-8'><FiPhone /> +971 52 482 1958</a>
                                     <a href="tel:+971553983008" className='d-flex align-items-center gap-8'><FiPhone /> +971 55 398 3008</a>
-                                    <a href="tel:+971568761752" className='d-flex align-items-center gap-8'><FiPhone /> +971 56 876 1752</a>
-                                    <a href="mailto:Info@geeksouq.com" className='d-flex align-items-center gap-8'><FiMail /> Info@geeksouq.com</a>
+                                    <a href="mailto:Info@geeksouq.com" className='d-flex align-items-center gap-8'><FiMail /> contactus@geeksouq.com</a>
                                 </div>
                                 <p className='fs-18 py-16 d-flex align-items-center gap-8'><FiMapPin /> <span>Sharjah Media City (Shams),<br /> Sharjah, UAE</span></p>
                                 <p className='fs-18 py-16 d-flex align-items-center gap-8'><FiClock /> <span>Opening Hours:<br /> Mon - Sat: 09.00 AM - 06.00 PM</span></p>
