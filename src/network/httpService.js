@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { CheckForHttpErrors } from 'src/utils/functions';
 
-export const URL = 'https://backend.cyphion.com'
+export const URL = process.env.REACT_APP_API_URL
 // export const URL = 'http://localhost:5000'
 
 
