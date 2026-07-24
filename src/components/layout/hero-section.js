@@ -1,30 +1,30 @@
 import { AnimatePresence, motion } from "framer-motion"
 import { useEffect, useState } from "react"
-import image1 from 'src/Assests/hero-section/1.png'
-import image3 from 'src/Assests/hero-section/10.png'
-import Limage3 from 'src/Assests/hero-section/11.png'
-import Limage6 from 'src/Assests/hero-section/12.png'
-import Limage1 from 'src/Assests/hero-section/2.png'
-import Limage2 from 'src/Assests/hero-section/3.png'
-import Limage4 from 'src/Assests/hero-section/4.png'
-import Limage5 from 'src/Assests/hero-section/5.png'
-import image2 from 'src/Assests/hero-section/6.png'
-import image4 from 'src/Assests/hero-section/7.png'
-import image5 from 'src/Assests/hero-section/8.png'
-import image6 from 'src/Assests/hero-section/9.png'
+import image1 from 'src/Assests/hero-section/1.webp'
+import image3 from 'src/Assests/hero-section/10.webp'
+import Limage3 from 'src/Assests/hero-section/11.webp'
+import Limage6 from 'src/Assests/hero-section/12.webp'
+import Limage1 from 'src/Assests/hero-section/2.webp'
+import Limage2 from 'src/Assests/hero-section/3.webp'
+import Limage4 from 'src/Assests/hero-section/4.webp'
+import Limage5 from 'src/Assests/hero-section/5.webp'
+import image2 from 'src/Assests/hero-section/6.webp'
+import image4 from 'src/Assests/hero-section/7.webp'
+import image5 from 'src/Assests/hero-section/8.webp'
+import image6 from 'src/Assests/hero-section/9.webp'
 import Caretdown from 'src/assets/images/caret-down.svg'
 import useVisible from 'src/hooks/useVisible'
-import users from '../../Assests/images/Users.png'
+import users from '../../Assests/images/Users.webp'
 import LaptopSliderComponent from "../base/laptopSlider"
 import SliderComponent from "../base/slider"
 
 const slidesDataM = [
-    { id: 1, image: `${image6}?v=${new Date().getTime()}`, text: '1' },
-    { id: 2, image: `${image4}?v=${new Date().getTime()}`, text: '2' },
-    { id: 3, image: `${image1}?v=${new Date().getTime()}`, text: '2' },
-    { id: 4, image: `${image5}?v=${new Date().getTime()}`, text: '2' },
-    { id: 5, image: `${image2}?v=${new Date().getTime()}`, text: '2' },
-    { id: 6, image: `${image3}?v=${new Date().getTime()}`, text: '2' },
+    { id: 1, image: image6, text: '1' },
+    { id: 2, image: image4, text: '2' },
+    { id: 3, image: image1, text: '2' },
+    { id: 4, image: image5, text: '2' },
+    { id: 5, image: image2, text: '2' },
+    { id: 6, image: image3, text: '2' },
 ];
 
 

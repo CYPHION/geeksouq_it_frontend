@@ -17,8 +17,15 @@
         width: 190px;
       }
 
+      // Phones: without this the 480–766px range fell back to the base 270px,
+      // making the logo far too large. Keep $small-mobile last so it wins on the
+      // smallest screens.
+      @media #{$sm-layout} {
+        width: 150px;
+      }
+
       @media #{$small-mobile} {
-        width: 250px;
+        width: 130px;
       }
 
     }

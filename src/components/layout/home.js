@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import Limage6 from 'src/Assests/hero-section/12.png'
-import image6 from 'src/Assests/hero-section/9.png'
+import Limage6 from 'src/Assests/hero-section/12.webp'
+import image6 from 'src/Assests/hero-section/9.webp'
 import FixedForm from '../base/fixedForm'
 import Seo from '../base/seo'
 import PricingOne from './PricingOne'

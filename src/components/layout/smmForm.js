@@ -6,32 +6,34 @@ import InputField from "../base/inputField";
 import Seo from "../base/seo";
 import TextArea from "../base/textArea";
 
+const initialData = {
+    businessOverview: '',
+    sellingPoints: '',
+    targetAudience: '',
+    demographics: '',
+    socialMediaPlatforms: '',
+    socialMediaPresence: '',
+    marketingGoals: '',
+    engagementGoals: '',
+    competitors: '',
+    admiredCompetitors: '',
+    contentResonance: '',
+    contentCreation: '',
+    platformPreference: '',
+    activePlatforms: '',
+    measureSuccess: '',
+    importantKPIs: '',
+    audienceEngagement: '',
+    responseStrategy: '',
+}
+
 const SMMForm = () => {
 
     const [name, setName] = useState('')
     const [email, setEmail] = useState('')
     const [loading, setLoading] = useState(false)
 
-    const [formData, setFormData] = useState({
-        businessOverview: '',
-        sellingPoints: '',
-        targetAudience: '',
-        demographics: '',
-        socialMediaPlatforms: '',
-        socialMediaPresence: '',
-        marketingGoals: '',
-        engagementGoals: '',
-        competitors: '',
-        admiredCompetitors: '',
-        contentResonance: '',
-        contentCreation: '',
-        platformPreference: '',
-        activePlatforms: '',
-        measureSuccess: '',
-        importantKPIs: '',
-        audienceEngagement: '',
-        responseStrategy: '',
-    });
+    const [formData, setFormData] = useState(initialData);
     const [errors, setErrors] = useState({});
 
     const handleChange = (e) => {
@@ -44,7 +46,6 @@ const SMMForm = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setLoading(true)
         const newErrors = {};
         if (!name) newErrors.name = 'Name is required.';
         if (!email) newErrors.email = 'Email is required.';
@@ -54,20 +55,27 @@ const SMMForm = () => {
             return
         }
 
-        const additionalData = {
-            name,
-            email,
-            formData: formData
-        };
-        const type = 'Social Media ';
+        setErrors({})
+        setLoading(true)
+        try {
+            const additionalData = {
+                name,
+                email,
+                formData: formData
+            };
+            const type = 'Social Media ';
 
-        const isSubmitted = await generateAndSendPDF(additionalData, type);
-
-        if (isSubmitted) {
-            toast.success('Form submitted successfully!');
-            // Additional logic for successful submission
+            const isSubmitted = await generateAndSendPDF(additionalData, type);
+            if (isSubmitted) {
+                setFormData(initialData);
+                setName("");
+                setEmail("");
+            }
+        } catch (err) {
+            toast.error("Submission failed. Please try again.");
+        } finally {
+            setLoading(false)
         }
-        setLoading(false)
     };
 
     return (
@@ -276,8 +284,10 @@ const SMMForm = () => {
                         column={4}
                     />
                 </div>
-                <div class="smm-buttons">
-                    <button className='submit-button' onClick={handleSubmit} disabled={loading}>Submit</button>
+                <div className="smm-buttons">
+                    <button className='submit-button' onClick={handleSubmit} disabled={loading}>
+                        {loading ? (<><span className="btn-spinner" aria-hidden="true"></span>Submitting…</>) : "Submit"}
+                    </button>
                     {/* <button className='cont-button'>Save And Continue Later</button> */}
                 </div>
 

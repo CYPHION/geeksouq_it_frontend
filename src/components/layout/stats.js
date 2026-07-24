@@ -78,13 +78,13 @@ function Stats() {
         </div>
       </div>
       <div className="numbers_screen">
-        <div class="numbers_bg-grad"></div>
-        <div class="numbers_grad"></div>
-        <div class="numbers_grad is-right"></div>
+        <div className="numbers_bg-grad"></div>
+        <div className="numbers_grad"></div>
+        <div className="numbers_grad is-right"></div>
         <div className="numbers_screen-left">
           <div className="numbers_screen-box-left">
             <img
-              src="/images1/images2/Ecommerce-Website/3.png"
+              src="/images1/images2/Ecommerce-Website/3.webp"
               loading="lazy"
               // srcSet="project8 500w, project8 800w, main-assets/644e6303d74e6139e80de504_BG Shots-5-p-1080.jpg 1080w, main-assets/644e6303d74e6139e80de504_BG Shots-5.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 34vw"
@@ -92,7 +92,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/CA.png"
+              src="/images1/images2/CA.webp"
               loading="lazy"
               // srcSet="main-assets/644e630344c536ff8f9d1eb7_BG Shots-18-p-500.jpg 500w, main-assets/644e630344c536ff8f9d1eb7_BG Shots-18-p-800.jpg 800w, main-assets/644e630344c536ff8f9d1eb7_BG Shots-18-p-1080.jpg 1080w, main-assets/644e630344c536ff8f9d1eb7_BG Shots-18.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 9vw"
@@ -100,7 +100,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Mob/3a.png"
+              src="/images1/images2/Mob/3a.webp"
               loading="lazy"
               // srcSet="main-assets/644e63038bde350248308e93_BG Shots-15-p-500.jpg 500w, main-assets/644e63038bde350248308e93_BG Shots-15-p-800.jpg 800w, main-assets/644e63038bde350248308e93_BG Shots-15-p-1080.jpg 1080w, main-assets/644e63038bde350248308e93_BG Shots-15.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 6vw"
@@ -108,7 +108,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/2.png"
+              src="/images1/images2/Ecommerce-Website/2.webp"
               loading="lazy"
               // srcSet="main-assets/644e63037cd2c377c64a2bcb_BG Shots-8-p-500.jpg 500w, main-assets/644e63037cd2c377c64a2bcb_BG Shots-8-p-800.jpg 800w, main-assets/644e63037cd2c377c64a2bcb_BG Shots-8-p-1080.jpg 1080w, main-assets/644e63037cd2c377c64a2bcb_BG Shots-8.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 4vw"
@@ -116,7 +116,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Mob/2.png"
+              src="/images1/images2/Mob/2.webp"
               loading="lazy"
               // srcSet="main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing-p-500.jpg 500w, main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing-p-800.jpg 800w, main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing-p-1080.jpg 1080w, main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 3vw"
@@ -126,7 +126,7 @@ function Stats() {
           </div>
           <div className="numbers_screen-box-left">
             <img
-              src="/images1/images2/Ecommerce-Website/3.png"
+              src="/images1/images2/Ecommerce-Website/3.webp"
               loading="lazy"
               // srcSet="main-assets/644e6303d74e6139e80de504_BG Shots-5-p-500.jpg 500w, main-assets/644e6303d74e6139e80de504_BG Shots-5-p-800.jpg 800w, main-assets/644e6303d74e6139e80de504_BG Shots-5-p-1080.jpg 1080w, main-assets/644e6303d74e6139e80de504_BG Shots-5.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 34vw"
@@ -134,7 +134,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Mob/1.png"
+              src="/images1/images2/Mob/1.webp"
               loading="lazy"
               // srcSet="main-assets/644e630344c536ff8f9d1eb7_BG Shots-18-p-500.jpg 500w, main-assets/644e630344c536ff8f9d1eb7_BG Shots-18-p-800.jpg 800w, main-assets/644e630344c536ff8f9d1eb7_BG Shots-18-p-1080.jpg 1080w, main-assets/644e630344c536ff8f9d1eb7_BG Shots-18.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 9vw"
@@ -142,7 +142,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Mob/3a.png"
+              src="/images1/images2/Mob/3a.webp"
               loading="lazy"
               // srcSet="main-assets/644e63038bde350248308e93_BG Shots-15-p-500.jpg 500w, main-assets/644e63038bde350248308e93_BG Shots-15-p-800.jpg 800w, main-assets/644e63038bde350248308e93_BG Shots-15-p-1080.jpg 1080w, main-assets/644e63038bde350248308e93_BG Shots-15.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 6vw"
@@ -150,7 +150,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/2.png"
+              src="/images1/images2/Ecommerce-Website/2.webp"
               loading="lazy"
               // srcSet="main-assets/644e63037cd2c377c64a2bcb_BG Shots-8-p-500.jpg 500w, main-assets/644e63037cd2c377c64a2bcb_BG Shots-8-p-800.jpg 800w, main-assets/644e63037cd2c377c64a2bcb_BG Shots-8-p-1080.jpg 1080w, main-assets/644e63037cd2c377c64a2bcb_BG Shots-8.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 4vw"
@@ -158,7 +158,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/3.png"
+              src="/images1/images2/3.webp"
               loading="lazy"
               // srcSet="main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing-p-500.jpg 500w, main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing-p-800.jpg 800w, main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing-p-1080.jpg 1080w, main-assets/6458a1842835a8764a4d8b21_Open Graph Image Pricing.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 3vw"
@@ -170,7 +170,7 @@ function Stats() {
         <div className="numbers_screen-right">
           <div className="numbers_screen-box-right">
             <img
-              src="/images1/images2/Ecommerce-Website/4.png"
+              src="/images1/images2/Ecommerce-Website/4.webp"
               loading="lazy"
               // srcSet="main-assets/644e63028bde353618308e46_BG Shots-17-p-500.jpg 500w, main-assets/644e63028bde353618308e46_BG Shots-17-p-800.jpg 800w, main-assets/644e63028bde353618308e46_BG Shots-17-p-1080.jpg 1080w, main-assets/644e63028bde353618308e46_BG Shots-17.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 3vw"
@@ -178,7 +178,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/1.png"
+              src="/images1/images2/Ecommerce-Website/1.webp"
               loading="lazy"
               // srcSet="main-assets/644e63020aef43b1202b6c16_BG Shots-3-p-500.jpg 500w, main-assets/644e63020aef43b1202b6c16_BG Shots-3-p-800.jpg 800w, main-assets/644e63020aef43b1202b6c16_BG Shots-3-p-1080.jpg 1080w, main-assets/644e63020aef43b1202b6c16_BG Shots-3.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 4vw"
@@ -186,7 +186,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/5.png"
+              src="/images1/images2/Ecommerce-Website/5.webp"
               loading="lazy"
               // srcSet="main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2-p-500.jpg 500w, main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2-p-800.jpg 800w, main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2-p-1080.jpg 1080w, main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 6vw"
@@ -194,7 +194,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Mob/PT.png"
+              src="/images1/images2/Mob/PT.webp"
               loading="lazy"
               // srcSet="main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7-p-500.jpg 500w, main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7-p-800.jpg 800w, main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7-p-1080.jpg 1080w, main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 9vw"
@@ -202,7 +202,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/6.png"
+              src="/images1/images2/Ecommerce-Website/6.webp"
               loading="lazy"
               // srcSet="main-assets/644e630329bd36bd8d345c16_BG Shots-6-p-500.jpg 500w, main-assets/644e630329bd36bd8d345c16_BG Shots-6-p-800.jpg 800w, main-assets/644e630329bd36bd8d345c16_BG Shots-6-p-1080.jpg 1080w, main-assets/644e630329bd36bd8d345c16_BG Shots-6.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 34vw"
@@ -212,7 +212,7 @@ function Stats() {
           </div>
           <div className="numbers_screen-box-right">
             <img
-              src="/images1/images2/Ecommerce-Website/4.png"
+              src="/images1/images2/Ecommerce-Website/4.webp"
               loading="lazy"
               // srcSet="main-assets/644e63028bde353618308e46_BG Shots-17-p-500.jpg 500w, main-assets/644e63028bde353618308e46_BG Shots-17-p-800.jpg 800w, main-assets/644e63028bde353618308e46_BG Shots-17-p-1080.jpg 1080w, main-assets/644e63028bde353618308e46_BG Shots-17.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 3vw"
@@ -220,7 +220,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/1.png"
+              src="/images1/images2/Ecommerce-Website/1.webp"
               loading="lazy"
               // srcSet="main-assets/644e63020aef43b1202b6c16_BG Shots-3-p-500.jpg 500w, main-assets/644e63020aef43b1202b6c16_BG Shots-3-p-800.jpg 800w, main-assets/644e63020aef43b1202b6c16_BG Shots-3-p-1080.jpg 1080w, main-assets/644e63020aef43b1202b6c16_BG Shots-3.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 4vw"
@@ -228,7 +228,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/5.png"
+              src="/images1/images2/Ecommerce-Website/5.webp"
               loading="lazy"
               // srcSet="main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2-p-500.jpg 500w, main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2-p-800.jpg 800w, main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2-p-1080.jpg 1080w, main-assets/644e63031f1a3600bf6cc2ee_BG Shots-2.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 6vw"
@@ -236,7 +236,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Mob/4.png"
+              src="/images1/images2/Mob/4.webp"
               loading="lazy"
               // srcSet="main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7-p-500.jpg 500w, main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7-p-800.jpg 800w, main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7-p-1080.jpg 1080w, main-assets/644e6303c3356e1f5e66ae0d_BG Shots-7.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 9vw"
@@ -244,7 +244,7 @@ function Stats() {
               className="numbers_image"
             />
             <img
-              src="/images1/images2/Ecommerce-Website/6.png"
+              src="/images1/images2/Ecommerce-Website/6.webp"
               loading="lazy"
               // srcSet="main-assets/644e630329bd36bd8d345c16_BG Shots-6-p-500.jpg 500w, main-assets/644e630329bd36bd8d345c16_BG Shots-6-p-800.jpg 800w, main-assets/644e630329bd36bd8d345c16_BG Shots-6-p-1080.jpg 1080w, main-assets/644e630329bd36bd8d345c16_BG Shots-6.jpg 1440w"
               sizes="(max-width: 991px) 100vw, 34vw"

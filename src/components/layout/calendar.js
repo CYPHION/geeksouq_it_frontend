@@ -54,7 +54,7 @@ function Calendar() {
 
     const sendData = {
       ...e,
-      scheduleDate: formattedDate(new Date(`${selecteddate ? selecteddate : new Date().getDate()}-${months[selectedMonth]}-${selectYear}`), 'dd-MMM-yyyy')
+      scheduleDate: formattedDate(new Date(`${selecteddate ? selecteddate : new Date().getDate()}-${months[selectedMonth]}-${selectYear}`), 'yyyy-MM-dd')
     }
 
     await API.createForm(sendData).then(res => {

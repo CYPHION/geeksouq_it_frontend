@@ -2,6 +2,9 @@
     // padding: 4% 6%;
     margin: 0 auto;
     max-width: 800px;
+    // Below 480px the mobile-first rules below don't apply, so without this the
+    // phone frame stretched to 100% width. Cap it so it stays a reasonable size.
+    width: 60%;
 }
 
 @media all and (min-width: 480px) {

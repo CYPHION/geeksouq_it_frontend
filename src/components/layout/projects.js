@@ -1,7 +1,8 @@
 import { motion, useAnimation } from "framer-motion";
 import { useEffect, useState } from 'react';
 import { useInView } from 'react-intersection-observer';
-import Design from 'src/assets/images/project-design.png';
+import projectsBg from 'src/Assests/images/backImageDesign.webp';
+import Design from 'src/assets/images/project-design.webp';
 import useVisible from 'src/hooks/useVisible';
 import ProjectData from '../../data/projectsData.json';
 import TiltCard from "../base/TiltCard";
@@ -20,9 +21,14 @@ const billed = [
 
 
 function Projects() {
-      const [isLoading, setIsLoading] = useState(false)
       const [activeFilter, setActiveFilter] = useState("Web Development");
-      const [visibleItems, setVisibleItems] = useState([]);
+      // Seed the list from the default filter on the FIRST render (lazy initializer)
+      // instead of starting empty. An empty start renders a short/blank section for
+      // one frame, then jumps taller once the mount effect fills it in (layout shift
+      // + the white flash). Seeding it means the correct height is there immediately.
+      const [visibleItems, setVisibleItems] = useState(() =>
+            ProjectData.filter(item => item.category.includes(activeFilter))
+      );
       const { ref, controls } = useVisible()
       const { ref: ref2, controls: controls2 } = useVisible()
       const controlsRow = useAnimation();
@@ -50,11 +56,7 @@ function Projects() {
 
 
       const handleChange = (label) => {
-            setIsLoading(true)
             setActiveFilter(label);
-            setTimeout(() => {
-                  setIsLoading(false)
-            }, 1500);
       };
 
 
@@ -98,9 +100,18 @@ function Projects() {
             }
       };
 
+      // Warm the section's CSS background image on mount so it is fetched and
+      // decoded before the user scrolls here. Otherwise the browser only starts
+      // loading it when the section is about to paint, which pops in late and
+      // causes a scroll hitch while it decodes on the main thread.
+      useEffect(() => {
+            const img = new Image();
+            img.src = projectsBg;
+            if (img.decode) img.decode().catch(() => { });
+      }, []);
+
       useEffect(() => {
             const filteredItems = ProjectData.filter(item => item.category.includes(activeFilter));
-            filteredItems?.map(elem => console.log(elem))
             setVisibleItems(filteredItems);
       }, [activeFilter]);
 
@@ -113,7 +124,7 @@ function Projects() {
       return (
 
             <div className="projects container" id="projects">
-                  <img className='design' src={Design} alt={`${Design}dsa`} />
+                  <img className='design' src={Design} alt={`${Design}dsa`} loading="lazy" />
                   <div className="text-row">
 
                         <motion.div
@@ -128,7 +139,7 @@ function Projects() {
                         >
 
                               <div ref={ref}>
-                                    <p >Experince <br /> speaks in growing your</p>
+                                    <p >Experience <br /> speaks in growing your</p>
                                     <h1>Business</h1>
                               </div>
                         </motion.div>
@@ -147,7 +158,7 @@ function Projects() {
                         >
 
                               <p ref={ref}>
-                                    In the competitive online world, a standout website is your gateway to success. Our USA-based web development company specializes in crafting tailored solutions for businesses of all sizes.
+                                    In the competitive online world, a standout website is your gateway to success. Our UAE-based web development company specializes in crafting tailored solutions for businesses of all sizes.
                               </p>
                         </motion.div>
 
@@ -167,7 +178,7 @@ function Projects() {
                   >
                         {billed.map((data) => (
 
-                              <div className={activeFilter?.toLowerCase() === data?.label?.toLowerCase() ? "tab active" : "tab"} onClick={() => handleChange(data.label)}>
+                              <div key={data.id} className={activeFilter?.toLowerCase() === data?.label?.toLowerCase() ? "tab active" : "tab"} onClick={() => handleChange(data.label)}>
                                     {data?.label}
                               </div>
 
@@ -185,16 +196,11 @@ function Projects() {
                         animate={controlsRow}
                         transition={{ duration: 0.5, delay: 0.5 }}
                         className="cards"
-                  > {isLoading ?
-                        <div id='loader-div'>
-                              <span class="loader"></span>
-                        </div>
-                        :
-
-                        visibleItems?.map((elem) =>
+                  > {
+                        visibleItems?.map((elem, index) =>
                         (
                               elem?.category[0] === "Web Development" || elem?.category[0] === "E-Commerce" || elem?.category[0] === "Social Media Marketing" ?
-                                    <div className="card">
+                                    <div className="card" key={`${elem.id ?? 'item'}-${index}`}>
                                           {/* <img className='attach' src={Attach} alt="" />
                                         <img className='border' src={Border} alt="" /> */}
                                           {/* <img className='main-img' src={elem.image} alt="" /> */}
@@ -203,6 +209,7 @@ function Projects() {
                                                 src={elem?.image}
                                                 onClick={() => openModal(elem)}
                                                 alt=""
+                                                loading="lazy"
                                                 initial="initial"
                                                 animate="initial"
                                                 variants={hoverVariants}
@@ -210,7 +217,7 @@ function Projects() {
                                                 style={{ originX: 0.5, originY: 0.5 }}
                                           />
                                     </div>
-                                    : <TiltCard img={elem?.image} onClick={() => openModal(elem)} />
+                                    : <TiltCard key={`${elem.id ?? 'item'}-${index}`} img={elem?.image} onClick={() => openModal(elem)} />
                         ))}
                         <ModalSmall isOpen={!!selectedImage?.image && selectedImage.category[0] == "Logo Design"} onClose={closeModal} data={selectedImage} />
                         <Modal isOpen={!!selectedImage?.image && selectedImage.category[0] == "App Development"} onClose={closeModal} data={selectedImage} />

@@ -1,31 +1,34 @@
-import React, { useState } from 'react';
+import React from 'react';
 import '../../scss/base/checkbox.scss';
 
-const Checkbox = ({ label, yesLabel = "Yes", noLabel = "No", onChange, required, name }) => {
-    // State to track whether checkbox is checked
-    const [isChecked, setIsChecked] = useState(false);
+// Controlled Yes/No pair. The parent owns the value via `checked`:
+//   true  -> Yes selected
+//   false -> No selected
+//   '' / undefined -> nothing selected yet (so we never show a false "pre-ticked"
+//                     option the parent doesn't actually know about).
+// On click we report the choice through onChange using a synthetic checkbox event,
+// so the existing parent handler (`type === 'checkbox' ? checked : value`) keeps working.
+const Checkbox = ({ label, yesLabel = "Yes", noLabel = "No", onChange, required, name, checked }) => {
+    const isYes = checked === true;
+    const isNo = checked === false;
 
-    const handleCheckboxChange = (e) => {
-        const newChecked = !isChecked;
-        setIsChecked(newChecked);
-        if (onChange) {
-            onChange(e); // Pass the event object to the onChange handler
-        }
+    const emit = (value) => {
+        if (onChange) onChange({ target: { name, type: 'checkbox', checked: value } });
     };
 
     return (
         <div style={{ display: 'flex', flexDirection: 'column', padding: "20px" }}>
             <p>{label} {required ? <span style={{ color: "#a71922", fontWeight: 700 }}>(Required)</span> : ''}</p>
             <div style={{ display: 'flex', alignItems: 'center' }}>
-                {/* Checkbox with tick */}
+                {/* Yes option */}
                 <div className='logo-box'>
                     <label className="checkbox-container">
                         <input
                             type="checkbox"
                             className="logo-check"
                             name={name}
-                            checked={isChecked}
-                            onChange={handleCheckboxChange}
+                            checked={isYes}
+                            onChange={() => emit(true)}
                         />
                         <span className="checkmark"></span>
                     </label>
@@ -33,16 +36,16 @@ const Checkbox = ({ label, yesLabel = "Yes", noLabel = "No", onChange, required,
                 <p>{yesLabel}</p>
             </div>
 
-            {/* Checkbox with cross */}
+            {/* No option */}
             <div style={{ display: 'flex', alignItems: 'center' }}>
                 <div className='logo-box' >
                     <label className="checkbox-container">
                         <input
                             type="checkbox"
                             className="logo-check"
-                            checked={!isChecked}
                             name={name}
-                            onChange={handleCheckboxChange}
+                            checked={isNo}
+                            onChange={() => emit(false)}
                         />
                         <span className="cross-mark"></span>
                     </label>

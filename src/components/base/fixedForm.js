@@ -98,7 +98,7 @@ function FixedForm({ setOpen, data }) {
           </div>
           <button type="submit" className={`sub-btn-chat d-flex flex-row justify-content-center align-items-center gap-4 ${isLoading ? 'loading' : ''}`} >
             {isLoading ? <VscLoading className="spin" /> : <FiMail />}
-            Submit
+            {!isLoading && "Submit"}
           </button>
         </form> : <div className="form-chat-after flex-column  align-items-center  gap-16 ">
           <RxCross2 onClick={() => { setOpen(false); setFormdata(initialData) }} size={24} style={{ float: 'right', marginRight: '10px', cursor: 'pointer' }} />

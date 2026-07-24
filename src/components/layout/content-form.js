@@ -45,7 +45,6 @@ const ContentWritingForm = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setLoading(true)
         const newErrors = {};
         if (!formData.companyName) newErrors.companyName = 'Company Name is required.';
         if (!formData.contactEmail) newErrors.contactEmail = 'Contact Email is required.';
@@ -60,65 +59,41 @@ const ContentWritingForm = () => {
 
         // Clear previous errors if form is valid
         setErrors({});
-
-        const isSubmitted = await generateAndSendPDF({ name: formData.companyName, email: formData.contactEmail, formData }, "Content Writing")
-
-        if (isSubmitted) {
-            setFormData({
-                companyName: '',
-                contactEmail: '',
-                contactPhoneNumber: '',
-                originHistory: '',
-                industry: '',
-                primaryGoal: '',
-                reason: '',
-                description: '',
-                competitors: '',
-                keyFeatures: '',
-                differentiation: '',
-                keywords: '',
-                missionStatement: '',
-                taglines: '',
-                useCookies: '',
-                accountCreation: '',
-                paymentMethods: '',
-                saveCreditCardInfo: '',
-                ageLimitation: '',
-                refundRequirements: '',
-                shippingPolicy: '',
-                deliveryCharges: '',
-                refundPolicyDays: ''
-            })
-
+        setLoading(true);
+        try {
+            const isSubmitted = await generateAndSendPDF({ name: formData.companyName, email: formData.contactEmail, formData }, "Content Writing")
+            if (isSubmitted) {
+                setFormData({
+                    companyName: '',
+                    contactEmail: '',
+                    contactPhoneNumber: '',
+                    originHistory: '',
+                    industry: '',
+                    primaryGoal: '',
+                    reason: '',
+                    description: '',
+                    competitors: '',
+                    keyFeatures: '',
+                    differentiation: '',
+                    keywords: '',
+                    missionStatement: '',
+                    taglines: '',
+                    useCookies: '',
+                    accountCreation: '',
+                    paymentMethods: '',
+                    saveCreditCardInfo: '',
+                    ageLimitation: '',
+                    refundRequirements: '',
+                    shippingPolicy: '',
+                    deliveryCharges: '',
+                    refundPolicyDays: ''
+                })
+            }
+        } catch (err) {
+            toast.error("Submission failed. Please try again.");
+        } finally {
+            setLoading(false);
         }
-        if (isSubmitted) {
-            setFormData({
-                companyName: '',
-                contactEmail: '',
-                contactPhoneNumber: '',
-                originHistory: '',
-                industry: '',
-                primaryGoal: '',
-                reason: '',
-                description: '',
-                competitors: '',
-                keyFeatures: '',
-                differentiation: '',
-                keywords: '',
-                missionStatement: '',
-                taglines: '',
-                useCookies: '',
-                accountCreation: '',
-                paymentMethods: '',
-                saveCreditCardInfo: '',
-                ageLimitation: '',
-                refundRequirements: '',
-                shippingPolicy: '',
-                deliveryCharges: '',
-                refundPolicyDays: ''
-            })
-        }
-        setLoading(false)
     };
     return (
         <div className='cw-form'>
@@ -214,7 +189,9 @@ const ContentWritingForm = () => {
                     <InputField label={"In how many days refund policy will be applicable?"} name="refundPolicyDays" value={formData.refundPolicyDays} onChange={handleChange} />
                 </div>
                 <div className="cw-buttons">
-                    <button type='submit' className='submit-button' onClick={handleSubmit} disabled={loading}>Submit</button>
+                    <button type='submit' className='submit-button' onClick={handleSubmit} disabled={loading}>
+                        {loading ? (<><span className="btn-spinner" aria-hidden="true"></span>Submitting…</>) : "Submit"}
+                    </button>
                     {/* <button type='button' className='cont-button'>Save And Continue Later</button> */}
                 </div>
             </div>

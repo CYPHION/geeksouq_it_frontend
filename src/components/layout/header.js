@@ -7,6 +7,7 @@ import hambugerIcon from "../../Assests/icons/hamburger-s.svg";
 import phoneIcon from "../../Assests/icons/fi-ss-phone-call.svg";
 import seoIcon from "../../Assests/icons/seo.svg";
 import webppIcon from "../../Assests/icons/webAppDev.svg";
+import { BsChevronDown } from "react-icons/bs";
 
 const Header = ({ setActiveName }) => {
   const [open, setOpen] = useState(false);
@@ -113,7 +114,7 @@ const Header = ({ setActiveName }) => {
             </li>
             {/* this service includes dropdown in multiple category  */}
             <li onClick={() => setOpen(!open)} className="cursor-pointer">
-              Services
+              Services <BsChevronDown className="mt-3"/>
               {open && (
                 <div className="dropdownMenu">
                   <ul>
@@ -137,7 +138,7 @@ const Header = ({ setActiveName }) => {
                         Social Media
                       </Link>
                     </li>
-                    <li>
+                    {/* <li>
                       <Link to={`/?active=Hosting`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Hosting"); }}>
                         <img
                           src={webppIcon}
@@ -146,7 +147,7 @@ const Header = ({ setActiveName }) => {
                         />
                         Hosting
                       </Link>
-                    </li>
+                    </li> */}
                     {/* <li>
                       <Link to={`/?active=Web Development`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("App Development"); }}>
                         <img
@@ -244,7 +245,7 @@ const Header = ({ setActiveName }) => {
             </li>
             <li onClick={() => { scrollToDiv("ourProcess"); setShowNavbar(false); setActiveName("") }} className={`${activeClass === 'ourProcess' ? "active" : ''}`}>
               {" "}
-              <Link to="/#ourProcess">Our process</Link>
+              <Link to="/#ourProcess">Our Process</Link>
             </li>
             <li onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("") }} className={`${activeClass === 'price' ? "active" : ''}`}>
               <Link to="/#price">

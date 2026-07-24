@@ -24,12 +24,12 @@ const testimonialsData = [
   {
     name: "Kaleem",
     review:
-      "Excellent experience. Initially Got 2 rounds of many design possibilities, which helped narrow down on a decent design. Later I received more modifications in response to my requests and finally I had the ideal logo that both my business partner and I really loved!",
+      "Excellent experience. Initially got 2 rounds of many design possibilities, which helped narrow down on a decent design. Later I received more modifications in response to my requests and finally I had the ideal logo that both my business partner and I really loved!",
   },
   {
     name: "Nasir",
     review:
-      "Working with Soft Logic App on developing our new modern website for our business has been a fantastic experience Our project manager has been exceptional assisting in resolving technical issues and guiding me through the process of maximizing the potential of our new company website.",
+      "Working with GeekSouq on developing our new modern website for our business has been a fantastic experience. Our project manager has been exceptional, assisting in resolving technical issues and guiding me through the process of maximizing the potential of our new company website.",
   },
   {
     name: "Farooq",
@@ -115,8 +115,8 @@ const Testimonial = () => {
           <img src={imageRight} alt="" className="imgae-right" loading='lazy' />
         </div>
         <div className="testimonials-text">
-          <section class="section" id="section--3">
-            <div class="slider">
+          <section className="section" id="section--3">
+            <div className="slider">
               {testimonialsData.map((testimonial, index) => (
                 <div
                   key={index}

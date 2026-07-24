@@ -25,19 +25,19 @@ const data = [
         id: 3,
         img: devMode,
         title: 'Webapp development',
-        desc: 'Enhance your website effortlessly with our intuitive web development tools for',
+        desc: 'Enhance your website effortlessly with our intuitive web development tools for smooth performance, strong branding, and measurable business growth.',
     },
     {
         id: 4,
         img: circlechart,
         title: 'Social media marketing',
-        desc: 'Enhance your website effortlessly with our intuitive web development tools for',
+        desc: 'Turn your social presence into measurable growth with creative campaigns, targeted reach, and data-driven performance strategies.',
     },
     {
         id: 5,
         img: shop,
         title: 'E-commerce',
-        desc: 'Empower your business with our strategic solutions designed for sustainable',
+        desc: 'Empower your business with our strategic e-commerce solutions designed for sustainable growth, better conversions, and a smoother customer journey.',
     }
 ];
 
@@ -47,27 +47,28 @@ const SalesDetail = () => {
     const itemsRefs = useRef([]);
 
     useEffect(() => {
-        const container = containerRef.current;
-
+        // Activate the card sitting in the vertical centre of the viewport.
+        // The negative top/bottom rootMargin collapses the observer root to a thin
+        // horizontal band at the screen's centre, so only ONE card intersects at a
+        // time. This makes the active card change cleanly instead of flickering
+        // (fast scroll) or sticking (stopping mid-scroll), and it works on mobile
+        // where tall cards never reach a 50% visibility threshold.
         const observer = new IntersectionObserver(
             (entries) => {
                 entries.forEach((entry) => {
                     if (entry.isIntersecting) {
                         const index = itemsRefs.current.indexOf(entry.target);
-                        setActiveIndex(index);
+                        if (index !== -1) setActiveIndex(index);
                     }
                 });
             },
-            { threshold: 0.5 } // Adjust this value if needed
+            { root: null, rootMargin: '-45% 0px -45% 0px', threshold: 0 }
         );
 
-        itemsRefs.current.forEach((ref) => {
-            observer.observe(ref);
-        });
+        const items = itemsRefs.current.filter(Boolean);
+        items.forEach((ref) => observer.observe(ref));
 
-        return () => {
-            observer.disconnect();
-        };
+        return () => observer.disconnect();
     }, []);
 
 
@@ -88,7 +89,7 @@ const SalesDetail = () => {
                                     <img src={circle} alt="eclpse" loading='lazy' />
                                 </div>
                                 <div className='textDiv'>
-                                    <p >Join the ranks of our successful clients in 2023. With over 1100 websites developed. We've propelled businesses to millions in revenue. Let's fuel your success story together.</p>
+                                    <p >Join the ranks of our successful clients in 2026. With over 200 projects finished, we've propelled businesses to millions in revenue. Let's fuel your success story together.</p>
                                 </div>
                             </div>
                         </div>

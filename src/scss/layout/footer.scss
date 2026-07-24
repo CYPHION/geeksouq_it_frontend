@@ -2,12 +2,12 @@
   .l-h {
     line-height: 2rem;
   }
+
   background: rgb(139, 62, 143);
-  background: linear-gradient(
-    90deg,
+  background: linear-gradient(90deg,
     rgba(139, 62, 143, 1) 59%,
-    rgba(61, 155, 214, 1) 95%
-  );
+    rgba(61, 155, 214, 1) 95%);
+
   .contact-info a {
     color: inherit;
 
@@ -15,6 +15,7 @@
       text-decoration: underline;
     }
   }
+
   .social-links a {
     color: inherit;
     transition: color 0.3s;
@@ -23,7 +24,12 @@
     &.facebook:hover {
       color: #1877f2;
     }
+
+    &.whatsapp:hover {
+      color: #25d366;
+    }
   }
+
   .inner-div {
     overflow: hidden;
     color: $white;
@@ -34,16 +40,19 @@
     .topDiv {
       flex-wrap: wrap;
       padding-bottom: min(50px, 6vw);
+
       :nth-child(1) {
         img {
           width: 220px;
           height: 150px;
           object-fit: contain;
         }
+
         .input-container {
           //   border: 1px solid red;
           width: fit-content;
           position: relative;
+
           input {
             color: $purple;
             padding: 15px 110px 15px 30px;
@@ -55,6 +64,7 @@
               color: $purple;
             }
           }
+
           button {
             position: absolute;
             width: 100px;
@@ -63,6 +73,20 @@
             border-radius: 35px;
             border: 1px solid $purple;
             color: $purple;
+
+            &:disabled {
+              cursor: not-allowed;
+              opacity: 0.8;
+            }
+
+            // The global .btn-spinner is white (invisible on this light button),
+            // so recolour it in the brand purple.
+            .btn-spinner {
+              width: 1.3rem;
+              height: 1.3rem;
+              border-color: rgba(139, 62, 143, 0.35);
+              border-top-color: $purple;
+            }
           }
         }
       }
@@ -71,11 +95,13 @@
         .logos-div {
           display: flex;
           gap: 10px;
+
           .logo-span {
             z-index: 10;
             border-radius: 10px;
             background-color: $white;
             overflow: hidden;
+
             .socialIcons {
               background-color: $white;
               padding: 0;
@@ -87,6 +113,7 @@
         }
       }
     }
+
     .bottom-div {
       padding: 20px 0;
       position: relative;
@@ -117,16 +144,34 @@
       }
     }
   }
+
   @media #{$md-layout} {
     .inner-div {
       .topDiv {
-        flex-direction: column;
+        flex-direction: row;
+        // `justify-content: space-between` (from the .topDiv markup) distributes
+        // free space along the main axis — which is now vertical — so reset it and
+        // use one even gap between the stacked sections instead.
+        justify-content: flex-start;
+        gap: 24px;
+
+        // The logo is boxed at a fixed 150px height with object-fit:contain, which
+        // leaves empty vertical space above/below the artwork (the "gap after the
+        // logo" that crowds the next section). Let the box hug the logo instead;
+        // display:block also removes the inline-image baseline gap.
+        >div:first-child img {
+          height: 150px;
+          display: block;
+        }
       }
+
       .bottom-div {
         flex-direction: column;
+
         p {
           padding: 10px 0;
         }
+
         .abs-logo {
           width: 320px;
           height: 320px;

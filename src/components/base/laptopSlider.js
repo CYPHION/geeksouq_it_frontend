@@ -41,6 +41,7 @@ const LaptopSliderComponent = ({ slide = false, imgId, currentImg, slidesData, i
                     {
                         slidesData.map((elem, index) => (
                             <div
+                                key={elem.id ?? index}
                                 style={{ opacity: index === currentSlide ? 1 : 0, transition: 'left 1s ease, opacity .5s ease', left: index === currentSlide ? 0 : '-50px' }}
                                 className="viewport"
                             >

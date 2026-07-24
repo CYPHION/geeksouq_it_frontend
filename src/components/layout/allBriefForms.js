@@ -38,7 +38,25 @@ export const AllBriefForms = () => {
     const getAllForms = async () => {
         setIsLoading(true)
         const res = await API.getAllBreifForms()
-        const data = res?.data?.map((elem, index) => ({ number: index + 1, type: elem.type, file: elem?.formImage, download: elem?.formImage, userImage: elem?.userImage, delete: elem?.id }))
+        const items = Array.isArray(res)
+            ? res
+            : Array.isArray(res?.data)
+                ? res.data
+                : Array.isArray(res?.result)
+                    ? res.result
+                    : Array.isArray(res?.results)
+                        ? res.results
+                        : [];
+
+        const data = items.map((elem, index) => ({
+            number: index + 1,
+            type: elem.type,
+            file: elem?.formImage,
+            download: elem?.formImage,
+            userImage: elem?.userImage,
+            delete: elem?.id,
+        }))
+
         setBriefForms(data)
         setIsLoading(false)
     }
@@ -105,7 +123,7 @@ export const AllBriefForms = () => {
                     className="delete-button"
                     onClick={() => deleteBriefForms(value)}
                 >
-                    <i class="fa fa-trash" aria-hidden="true" color="white"></i>
+                    <i className="fa fa-trash" aria-hidden="true" color="white"></i>
                 </button>
             ),
         },
@@ -124,6 +142,12 @@ export const AllBriefForms = () => {
     return (
         <div className="all-forms" onSubmit={verifyAdmin}>
             <Seo title="Admin Portal" path="/admin-forms" noIndex />
+            {isVerified && (
+                <div className="admin-welcome">
+                    <h1 className="admin-welcome-title">Welcome to Admin Portal</h1>
+                    <p className="admin-welcome-subtitle">Manage and review all submitted brief forms below.</p>
+                </div>
+            )}
             <Table columns={columns} data={briefForms} />
             <div className={`admin-modal ${isVerified ? 'verified' : ''}`}>
                 <img src={mainLogo} className='admin-logo' />
@@ -134,7 +158,7 @@ export const AllBriefForms = () => {
                     <button type="submit" className="admin-verify">Verify</button>
                 </form>
             </div>
-            {isLoading && <div class="loader"></div>}
+            {isLoading && <div className="loader"></div>}
         </div>
     );
 }

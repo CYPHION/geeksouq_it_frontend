@@ -65,8 +65,8 @@ function Accordion({ heading, dexcription, isActive, logo, icons }) {
                                     Tools Used:
                                 </p>
                                 <div className="tags d-flex align-items-center gap-8">
-                                    {icons?.map((item) => (
-                                        <div>
+                                    {icons?.map((item, i) => (
+                                        <div key={i}>
                                             {item}
                                         </div>
                                     ))}

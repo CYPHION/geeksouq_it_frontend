@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { BiSolidDollarCircle } from "react-icons/bi";
 import { BsSearch } from "react-icons/bs";
 import { FaLaptopCode } from "react-icons/fa";
@@ -108,7 +108,9 @@ const Timeline = () => {
             heading: "Test",
             dexcription: `<ul>
             <li>Important & underrated. Quality of final product comes down to solid QA.</li>
-            <li>Manual Testing - a real human, using your product on a real device, and tearing it apart to find any bug that needs fixing. I Automation Testing - automatic testing that mimics the human. I Unit Testing - automatic testing done directly on the code, not the product</li>
+            <li>Manual Testing - a real human, using your product on a real device, and tearing it apart to find any bug that needs fixing.</li>
+            <li>Automation Testing - automatic testing that mimics the human.</li>
+            <li>Unit Testing - automatic testing done directly on the code, not the product.</li>
             <li>Supported devices: All modern iOS device, Android devices and computer browsers</li>
             </ul>`,
             icons: [
@@ -202,7 +204,7 @@ const Timeline = () => {
                     <div className="lft-sec">
 
                         {data?.map((elem, index) => (
-                            <>
+                            <Fragment key={index}>
                                 {elem?.para ? <p className="sub-head">{elem?.para}</p>
                                     :
                                     <div className={`d-flex ticket ${activeIndex === index ? 'active' : ''}`} onClick={() => handleItemClick(index)}>
@@ -225,7 +227,7 @@ const Timeline = () => {
                                             {...elem}
                                         />
                                     </div>}
-                            </>
+                            </Fragment>
                         ))}
                     </div>
                     <div className="rig-sec d-flex align-items-center justify-content-center" style={{
@@ -248,8 +250,8 @@ const Timeline = () => {
                                         Tools Used:
                                     </p>
                                     <div className="tags d-flex align-items-center gap-8">
-                                        {data[activeIndex]?.icons?.map((item) => (
-                                            <div>
+                                        {data[activeIndex]?.icons?.map((item, i) => (
+                                            <div key={i}>
                                                 {item}
                                             </div>
                                         ))}

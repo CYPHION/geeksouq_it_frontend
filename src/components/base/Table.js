@@ -12,7 +12,7 @@ const Table = ({ columns, data }) => {
                     </tr>
                 </thead>
                 <tbody>
-                    {data.map((row, rowIndex) => (
+                    {data?.length ? data.map((row, rowIndex) => (
                         <tr key={rowIndex}>
                             {columns.map((column, colIndex) => (
                                 <td key={colIndex}>
@@ -22,7 +22,11 @@ const Table = ({ columns, data }) => {
                                 </td>
                             ))}
                         </tr>
-                    ))}
+                    )) : (
+                        <tr>
+                            <td colSpan={columns.length} className="text-center">No submissions found</td>
+                        </tr>
+                    )}
                 </tbody>
             </table>
         </div>

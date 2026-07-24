@@ -50,7 +50,7 @@ export class API {
   }
 
   static async uploadFile(file) {
-    return HttpService.POST(`/uploads`, file)
+    return HttpService.POST(`/upload/single`, file)
   }
 
 }

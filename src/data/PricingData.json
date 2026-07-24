@@ -1,99 +1,65 @@
 [
   {
     "id": 1,
-    "title": "Standard",
-    "subtitle": "Large Team",
-    "category": [
-      "Social Media"
-    ],
-    "yprice": "(40,000 PKR)",
+    "title": "Basic",
+    "subtitle": "Starter",
+    "category": ["Social Media"],
+    "yprice": "(AED 1,000)",
     "yduration": "",
-    "mprice": "Rs. 30,000/-",
+    "mprice": "AED 750/-",
     "mduration": "/monthly",
     "facility": [
-      "30 Days Content",
-      "Stories",
-      "Keyword Research",
+      "15 Posts / 30 Days (Alternate Days)",
+      "Stories on Alternate Days",
       "2 Platforms (Facebook, Instagram)",
-      "Awareness Ads Campaign (Meta: Facebook, Instagram) ",
-      "Weekly/Monthly Reporting",
-      "30 Days Content Preparation",
-      "Stock Images",
-      "Premium Design"
+      "Content Preparation",
+      "Basic Keyword & Hashtag Research",
+      "Stock Images Included",
+      "Creative Design Support",
+      "Bi-Weekly Reporting"
     ]
   },
   {
     "id": 2,
-    "title": "Limited Time Offer",
+    "title": "Standard",
     "subtitle": "Large Team",
-    "category": [
-      "Social Media"
-    ],
+    "category": ["Social Media"],
     "popular": "Limited Time Offer",
-    "yprice": "(45,000 PKR)",
+    "yprice": "(AED 2,000)",
     "yduration": "",
-    "mprice": "Rs. 35,000/- ",
+    "mprice": "AED 1,350/-",
     "mduration": "/monthly",
     "facility": [
-      "30 Days Content",
-      "Stories",
-      "2 Awareness Ads Campaign (Ad Budget Included) (Meta: Facebook, Instagram) ",
+      "30 Posts / 30 Days (Daily Posting)",
+      "Daily Stories",
       "2 Platforms (Facebook, Instagram)",
-      "Weekly/Monthly Reporting",
-      "30 Days Content Preparation",
-      "Stock Images",
-      "Premium Design"
+      "1 Awareness Ad Campaign Setup",
+      "Content Preparation",
+      "Premium Design",
+      "Stock Images Included",
+      "Weekly Reporting"
     ]
   },
   {
     "id": 3,
     "title": "Premium",
     "subtitle": "Large Team",
-    "category": [
-      "Social Media"
-    ],
+    "category": ["Social Media"],
     "popular": false,
-    "yprice": "(60,000 PKR)",
+    "yprice": "(AED 3,000)",
     "yduration": "",
-    "mprice": "Rs. 45,000/-  ",
+    "mprice": "AED 2,250/-",
     "mduration": "/monthly",
     "facility": [
-      "30 Days Content",
-      "Stories",
-      "Motion Graphics",
-      "Ads Management (Meta: Facebook, Instagram)",
-      "3 Platforms (Facebook, Instagram, TikTok)",
-      "Weekly/Monthly Reporting",
-      "30 Days Content Preparation",
-      "Stock Images",
-      "Premium Design"
-    ]
-  },
-  {
-    "id": 4,
-    "title": "Executive",
-    "subtitle": "Large Team",
-    "category": [
-      "Social Media"
-    ],
-    "popular": false,
-    "yprice": "(80,000 PKR)",
-    "yduration": "",
-    "mprice": "Rs. 65,000/-",
-    "mduration": "/monthly",
-    "facility": [
-      "30 Days Content",
-      "Stories",
-      "Motion Graphics",
-      "Ads Management (Meta: Facebook, Instagram)",
-      "5 Platforms (Facebook, Instagram, YouTube, TikTok, Twitter)",
-      "Weekly/Monthly Reporting",
-      "30 Days Content Preparation",
-      "Stock Images",
+      "30 Posts / 30 Days (Daily Posting)",
+      "Daily Stories on All Platforms",
+      "3–4 Platforms (Facebook, Instagram, TikTok + 1 Extra)",
+      "Ads Management (Meta + TikTok)",
+      "Motion Graphics / Reels Support",
+      "Advanced Content Strategy",
       "Premium Design",
-      "Influencer Marketing",
-      "Blogger Content",
-      "Product Photography (Studio Level) free up to 3-5 Products"
+      "Stock Images Included",
+      "Bi-Weekly Reporting"
     ]
   },
   {
@@ -190,9 +156,9 @@
     "category": [
       "Web Development"
     ],
-    "yprice": "(50,000 PKR)",
+    "yprice": "(2,000-AED)",
     "yduration": "()",
-    "mprice": "Rs. 40,000/-",
+    "mprice": "AED 1,500/-",
     "mduration": "/monthly",
     "facility": [
       "Premium design template",
@@ -215,10 +181,10 @@
     "category": [
       "Web Development"
     ],
-    "popular": "limited time offer",
-    "yprice": "(40,000 PKR)",
+    "popular": "Limited Time Offer",
+    "yprice": "(1,500 AED)",
     "yduration": "()",
-    "mprice": "Rs. 30,000/-",
+    "mprice": "AED 1,000/-",
     "mduration": "/monthly",
     "facility": [
       "Premade standard design template",
@@ -239,9 +205,9 @@
     "category": [
       "Web Development"
     ],
-    "yprice": "(65,000 PKR)",
+    "yprice": "(3,000 AED)",
     "yduration": "()",
-    "mprice": "Rs. 50,000/-",
+    "mprice": "AED 2,500/-",
     "mduration": "/monthly",
     "facility": [
       "Premium design template",

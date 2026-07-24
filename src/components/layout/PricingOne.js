@@ -23,7 +23,7 @@ const billed = [
     // { id: 5, label: "Domain & Hosting" },
     { id: 6, label: "Social Media" },
     // { id: 7, label: "Logo Designing" },
-    { id: 8, label: "Hosting" },
+    // { id: 8, label: "Hosting" },
 ];
 
 const data = [
@@ -73,15 +73,15 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
     }, [activeFilter]); // Re-run the effect when activeFilter changes
 
     useEffect(() => {
+        // Rotate the ring logos left by one every 3s. Depending on `ringImages`
+        // here would recreate the interval on every tick, so keep deps empty and
+        // derive the next order purely from the previous state.
         const interval = setInterval(() => {
-            setRingImages(prevImages => {
-                const nextIndex = (prevImages.findIndex(img => img.localPath === ringImages[0].localPath) + 1) % prevImages.length;
-                return [...prevImages.slice(nextIndex), ...prevImages.slice(0, nextIndex)];
-            });
-        }, 3000); // Adjust the interval as needed
+            setRingImages(prevImages => [...prevImages.slice(1), ...prevImages.slice(0, 1)]);
+        }, 3000);
 
         return () => clearInterval(interval);
-    }, [ringImages]);
+    }, []);
 
     useEffect(() => {
         activeName ? setActiveFilter(activeName) : setActiveFilter("Web Development")
@@ -113,7 +113,7 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
             </div >
             <div style={{ position: 'relative' }}>
                 <div style={{ position: 'relative' }}>
-                    <img className='ellipse' src={ellipse} />
+                    <img className='ellipse' src={ellipse} loading="lazy" />
                     <div className="row mb--50  " style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap' }} >
                         {visibleItems.map((data, index) => (
                             <div className="col-lg-4 " key={index}>
@@ -149,7 +149,7 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
                 </div>
                 <div className='box'>
                     <div className='card m-24 p-24'>
-                        <p>All of our project includes</p>
+                        <p>All of our projects include</p>
                         <div className='d-flex align-items-center justify-content-center mt-16 gap-8'>
                             {data?.map((elem) => (
                                 <span key={elem.id} className='d-flex align-items-center' ><img src={Tick} alt='tick' className='tickIcon' loading='lazy' /> {elem.title} </span>
@@ -157,7 +157,7 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
                         </div>
                     </div>
                 </div>
-                <img className='blueEllipse' src={blueEllipse} />
+                <img className='blueEllipse' src={blueEllipse} loading="lazy" />
             </div>
             <div className='bottom-div'>
                 <div className='innerDiv'>
@@ -172,7 +172,7 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
                         <img src={ring} alt='ring' className='ring' loading='lazy' />
 
                         {ringImages?.map((elem, index) => (
-                            <img src={elem.localPath} alt='ring' className={`brandLogos ${index === currentIndex ? 'active' : (index === (currentIndex + 1) % ringImages.length ? 'next' : 'previous')}`} loading='lazy' />
+                            <img key={elem.id ?? index} src={elem.localPath} alt='ring' className={`brandLogos ${index === currentIndex ? 'active' : (index === (currentIndex + 1) % ringImages.length ? 'next' : 'previous')}`} loading='lazy' />
                         ))}
 
                         <img src={ringImages[currentIndex].localPath} alt='logo' className='brandLogos' loading='lazy' />

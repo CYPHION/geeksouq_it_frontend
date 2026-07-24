@@ -33,7 +33,6 @@ const SeoForm = () => {
 
     const handleSubmit = async (event) => {
         event.preventDefault();
-        setLoading(true)
         // Validate form fields
         const newErrors = {};
         if (!name) newErrors.name = 'Name is required.';
@@ -53,23 +52,27 @@ const SeoForm = () => {
 
         // Clear previous errors if form is valid
         setErrors({});
-
-        const isSubmitted = await generateAndSendPDF({ name, email, formData }, "SEO");
-
-        if (isSubmitted) {
-            // Clear form data after submission
-            setFormData({
-                businessObjectives: '',
-                specificProducts: '',
-                keywords: '',
-                competitors: '',
-                localSEO: '',
-                geographicAreas: '',
-                conversionSuccess: '',
-                kpis: ''
-            });
+        setLoading(true);
+        try {
+            const isSubmitted = await generateAndSendPDF({ name, email, formData }, "SEO");
+            if (isSubmitted) {
+                // Clear form data after submission
+                setFormData({
+                    businessObjectives: '',
+                    specificProducts: '',
+                    keywords: '',
+                    competitors: '',
+                    localSEO: '',
+                    geographicAreas: '',
+                    conversionSuccess: '',
+                    kpis: ''
+                });
+            }
+        } catch (err) {
+            toast.error("Submission failed. Please try again.");
+        } finally {
+            setLoading(false);
         }
-        setLoading(false)
     };
 
 
@@ -182,23 +185,15 @@ const SeoForm = () => {
                 <div >
                     <TextArea label={"What key performance indicators (KPIs) are important for you to track?"} row={2}
                         column={2} name="conversionSuccess"
-                        value={formData.conversionSuccess}
-                        onChange={handleChange}
-
-                    />
-                </div>
-                <div >
-                    <TextArea label={"What key performance indicators (KPIs) are important for you to track?"}
-                        row={2} column={2}
-                        name="kpis"
                         value={formData.kpis}
                         onChange={handleChange}
-
 
                     />
                 </div>
                 <div className="seo-buttons">
-                    <button type='submit' className='submit-button' onClick={handleSubmit} disabled={loading}>Submit</button>
+                    <button type='submit' className='submit-button' onClick={handleSubmit} disabled={loading}>
+                        {loading ? (<><span className="btn-spinner" aria-hidden="true"></span>Submitting…</>) : "Submit"}
+                    </button>
                     {/* <button type='button' className='cont-button'>Save And Continue Later</button> */}
                 </div>
 

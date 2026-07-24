@@ -6,10 +6,11 @@ import 'src/scss/index.scss';
 import Loader from "./components/base/loader";
 import FAQs from "./components/layout/FAQs";
 import PrivicyPolicy from "./components/layout/PrivicyPolicy";
+import AdminLayout from "./components/layout/AdminLayout";
+import MainLayout from "./components/layout/MainLayout";
+import NotFound from "./components/layout/NotFound";
 import { AllBriefForms } from "./components/layout/allBriefForms";
 import ContentWritingForm from "./components/layout/content-form";
-import Footer from './components/layout/footer';
-import Header from './components/layout/header';
 import Home from './components/layout/home';
 import { LogoFrom } from "./components/layout/logo-form";
 import SeoForm from "./components/layout/seo-form";
@@ -38,21 +39,27 @@ function App() {
           {/* <FixedButton /> */}
 
           <Router>
-            <Header setActiveName={setActiveName} />
             <Routes>
-              <Route path="/" element={<Home activeName={activeName} />} />
-              <Route path="/faq" element={<FAQs />} />
-              <Route path="/terms-condition" element={<TermsAndCondition />} />
-              <Route path="/privacy-policy" element={<PrivicyPolicy />} />
-              <Route path="/logo-form" element={<LogoFrom />} />
-              <Route path="/seo-form" element={<SeoForm />} />
-              <Route path="/content-writing-form" element={<ContentWritingForm />} />
-              <Route path="/smm-form" element={<SMMForm />} />
-              <Route path="/website-form" element={<WebsiteForm />} />
-              <Route path="/admin-forms" element={<AllBriefForms />} />
+              {/* Public website — shares the main header & footer */}
+              <Route element={<MainLayout setActiveName={setActiveName} />}>
+                <Route path="/" element={<Home activeName={activeName} />} />
+                <Route path="/faq" element={<FAQs />} />
+                <Route path="/terms-condition" element={<TermsAndCondition />} />
+                <Route path="/privacy-policy" element={<PrivicyPolicy />} />
+                <Route path="/logo-form" element={<LogoFrom />} />
+                <Route path="/seo-form" element={<SeoForm />} />
+                <Route path="/content-writing-form" element={<ContentWritingForm />} />
+                <Route path="/smm-form" element={<SMMForm />} />
+                <Route path="/website-form" element={<WebsiteForm />} />
+                <Route path="*" element={<NotFound />} />
+              </Route>
+
+              {/* Admin dashboard — its own header & footer */}
+              <Route element={<AdminLayout />}>
+                <Route path="/admin-forms" element={<AllBriefForms />} />
+              </Route>
             </Routes>
             {/* <LiveChat /> */}
-            <Footer setActiveName={setActiveName} />
           </Router>
         </div>
       </div>

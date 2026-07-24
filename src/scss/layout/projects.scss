@@ -1,5 +1,10 @@
 .projects {
-  background: url("../../Assests/images/backImageDesign.png") no-repeat top center;
+  // Solid fallback shown while the background image loads/decodes, so white text
+  // is never left on a blank white flash and there is no visible pop-in.
+  background-color: $secondary-main;
+  // background-image: url("../../Assests/images/backImageDesign.webp");
+  background-repeat: no-repeat;
+  background-position: top center;
   background-size: cover;
   color: white;
   padding-top: 150px;

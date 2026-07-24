@@ -74,7 +74,7 @@ const Card = ({ image, onClick }) => {
                     transform: 'translateZ(50px)',
                 }}
             >
-                <img src={image} style={{
+                <img src={image} loading="lazy" style={{
                     width: '90%', height: '90%', objectFit: 'cover', borderRadius: '20px',
 
                 }} />

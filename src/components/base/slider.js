@@ -30,21 +30,21 @@ const SliderComponent = ({ slide = false, imgId, currentImg, slidesData, initial
     }, [imgId]);
 
     return (
-        <div class="temp-wrapper">
-            <div class="px">
-                <div class="px__body">
-                    <div class="px__body__cut"></div>
-                    <div class="px__body__speaker"></div>
-                    <div class="px__body__sensor"></div>
+        <div className="temp-wrapper">
+            <div className="px">
+                <div className="px__body">
+                    <div className="px__body__cut"></div>
+                    <div className="px__body__speaker"></div>
+                    <div className="px__body__sensor"></div>
 
-                    <div class="px__body__mute"></div>
-                    <div class="px__body__up"></div>
-                    <div class="px__body__down"></div>
-                    <div class="px__body__right"></div>
+                    <div className="px__body__mute"></div>
+                    <div className="px__body__up"></div>
+                    <div className="px__body__down"></div>
+                    <div className="px__body__right"></div>
                 </div>
 
-                <div class="px__screen">
-                    <div class="px__screen__" >
+                <div className="px__screen">
+                    <div className="px__screen__" >
                         <AnimatePresence >
                             {
                                 slidesData?.length > 0 ? slidesData.map((elem, index) => (

@@ -628,3 +628,22 @@ p {
 .cursor-pointer {
   cursor: pointer;
 }
+
+/* Loading spinner used inside submit buttons (see the form submit buttons) */
+.btn-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid rgba(255, 255, 255, 0.45);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: btn-spin 0.7s linear infinite;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+@keyframes btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

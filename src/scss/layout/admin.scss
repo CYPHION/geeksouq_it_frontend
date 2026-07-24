@@ -1,0 +1,114 @@
+@import "../base/variable.scss";
+
+/* ===== Admin dashboard layout (sticky footer) ===== */
+.admin-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    /* grows to fill the remaining height so the footer stays at the bottom
+       even when the table has no data */
+    .admin-main {
+        flex: 1 0 auto;
+    }
+}
+
+/* ===== Admin dashboard header ===== */
+.admin-header {
+    background-color: $secondary-main;
+    color: $white;
+    padding: 12px 40px;
+    width: 100%;
+    box-sizing: border-box; /* include padding in width so it never overflows the viewport */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+
+    @media #{$sm-layout} {
+        padding: 12px 20px;
+    }
+
+    .admin-head-logo {
+        img.admin-head-logo-img {
+            width: 220px;
+            height: 56px;
+            object-fit: contain;
+            cursor: pointer;
+
+            @media #{$sm-layout} {
+                width: 160px;
+                height: 44px;
+            }
+        }
+    }
+
+    .admin-logout-btn {
+        gap: 8px;
+        background: $primary-gradient;
+        color: $white;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 46px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: opacity 0.25s ease, transform 0.25s ease;
+
+        &:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+
+        .admin-logout-icon {
+            font-size: 18px;
+        }
+
+        @media #{$sm-layout} {
+            padding: 8px 16px;
+            font-size: 14px;
+        }
+    }
+}
+
+/* ===== Admin dashboard welcome heading ===== */
+.admin-welcome {
+    text-align: center;
+    padding: 32px 20px 8px;
+
+    .admin-welcome-title {
+        font-size: 34px;
+        font-weight: 800;
+        margin: 0;
+        background: $primary-gradient;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+        @media #{$sm-layout} {
+            font-size: 26px;
+        }
+    }
+
+    .admin-welcome-subtitle {
+        margin: 8px 0 0;
+        font-size: 16px;
+        color: $secondary-info;
+
+        @media #{$sm-layout} {
+            font-size: 14px;
+        }
+    }
+}
+
+/* ===== Admin dashboard footer ===== */
+.admin-footer {
+    background-color: $secondary-main;
+    color: $white;
+    text-align: center;
+    padding: 20px 16px;
+    width: 100%;
+    box-sizing: border-box; /* include padding in width so it never overflows the viewport */
+
+    p {
+        margin: 0;
+        font-size: 15px;
+    }
+}

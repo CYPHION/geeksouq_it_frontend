@@ -75,16 +75,23 @@ const WebsiteForm = () => {
     // Handler for form submission
     const handleSubmit = async (e) => {
         e.preventDefault();
+        // Validate first; only enter the loading state once we start the async
+        // submit, and always leave it (finally) so the button can never get stuck.
+        if (!validateForm()) {
+            toast.error("Please fill the required fields");
+            return;
+        }
         setLoading(true)
-        if (validateForm()) {
+        try {
             const isSubmitted = await generateAndSendPDF({ name: formData.contactName, email: formData.email, formData }, "Website");
             if (isSubmitted) {
                 setFormData(initialData);
             }
-        } else {
-            toast.error("Please fill the required fields");
+        } catch (err) {
+            toast.error("Submission failed. Please try again.");
+        } finally {
+            setLoading(false)
         }
-        setLoading(false)
     };
     // Form validation function
     const validateForm = () => {
@@ -336,7 +343,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Account Login"
-                        name="homepageModules.accountLogin"
+                        name="accountLogin"
                         required
                         checked={formData.accountLogin}
                         onChange={handleInputChange}
@@ -346,7 +353,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Contact Information"
-                        name="homepageModules.contactInformation"
+                        name="contactInformation"
                         required
                         checked={formData.contactInformation}
                         onChange={handleInputChange}
@@ -356,7 +363,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Banner / Slider"
-                        name="homepageModules.bannerSlider"
+                        name="bannerSlider"
                         required
                         checked={formData.bannerSlider}
                         onChange={handleInputChange}
@@ -366,7 +373,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Content Area"
-                        name="homepageModules.contentArea"
+                        name="contentArea"
                         required
                         checked={formData.contentArea}
                         onChange={handleInputChange}
@@ -376,7 +383,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="News and Events Widget"
-                        name="homepageModules.newsEventsWidget"
+                        name="newsEventsWidget"
                         required
                         checked={formData.newsEventsWidget}
                         onChange={handleInputChange}
@@ -386,7 +393,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Site Search"
-                        name="homepageModules.siteSearch"
+                        name="siteSearch"
                         required
                         checked={formData.siteSearch}
                         onChange={handleInputChange}
@@ -396,7 +403,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Request For Information Form"
-                        name="homepageModules.requestForInformationForm"
+                        name="requestForInformationForm"
                         required
                         checked={formData.requestForInformationForm}
                         onChange={handleInputChange}
@@ -406,7 +413,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Blog Feed"
-                        name="homepageModules.blogFeed"
+                        name="blogFeed"
                         required
                         checked={formData.blogFeed}
                         onChange={handleInputChange}
@@ -416,7 +423,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Featured Products"
-                        name="homepageModules.featuredProducts"
+                        name="featuredProducts"
                         required
                         checked={formData.featuredProducts}
                         onChange={handleInputChange}
@@ -426,7 +433,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Video Gallery"
-                        name="homepageModules.videoGallery"
+                        name="videoGallery"
                         required
                         checked={formData.videoGallery}
                         onChange={handleInputChange}
@@ -437,7 +444,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Newsletter Subscription Option"
-                        name="homepageModules.newsletterSubscription"
+                        name="newsletterSubscription"
                         required
                         checked={formData.newsletterSubscription}
                         onChange={handleInputChange}
@@ -448,7 +455,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Shopping Cart Widget"
-                        name="homepageModules.shoppingCartWidget"
+                        name="shoppingCartWidget"
                         required
                         checked={formData.shoppingCartWidget}
                         onChange={handleInputChange}
@@ -458,7 +465,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Social Media Icons"
-                        name="homepageModules.socialMediaIcons"
+                        name="socialMediaIcons"
                         required
                         checked={formData.socialMediaIcons}
                         onChange={handleInputChange}
@@ -468,7 +475,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Twitter Feeds"
-                        name="homepageModules.twitterFeeds"
+                        name="twitterFeeds"
                         required
                         checked={formData.twitterFeeds}
                         onChange={handleInputChange}
@@ -478,7 +485,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Facebook Feeds"
-                        name="homepageModules.facebookFeeds"
+                        name="facebookFeeds"
                         required
                         checked={formData.facebookFeeds}
                         onChange={handleInputChange}
@@ -488,7 +495,7 @@ const WebsiteForm = () => {
                 <div>
                     <Checkbox
                         label="Any External API required?"
-                        name="homepageModules.externalAPI"
+                        name="externalAPI"
                         required
                         checked={formData.externalAPI}
                         onChange={handleInputChange}
@@ -551,7 +558,7 @@ const WebsiteForm = () => {
 
             <div className="web-buttons">
                 <button type="submit" className="submit-button" onClick={handleSubmit} disabled={loading}>
-                    Submit
+                    {loading ? (<><span className="btn-spinner" aria-hidden="true"></span>Submitting…</>) : "Submit"}
                 </button>
                 {/* <button type="button" className="cont-button">
                     Save And Continue Later

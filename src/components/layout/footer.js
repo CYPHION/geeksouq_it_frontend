@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import toast from 'react-hot-toast'
-import { FaFacebook } from 'react-icons/fa'
+import { FaFacebook, FaWhatsapp } from 'react-icons/fa'
 import { FiClock, FiMail, FiMapPin, FiPhone } from 'react-icons/fi'
 import { Link } from 'react-router-dom'
 import { API } from 'src/network/API'
@@ -15,6 +15,7 @@ import logo from '../../Assests/Logos/footer_logo.png'
 const Footer = ({ setActiveName }) => {
 
     const [email, setEmail] = useState('')
+    const [loading, setLoading] = useState(false)
     const [open, setOpen] = useState(false);
     const [showNavbar, setShowNavbar] = useState(false);
     const [isSticky, setIsSticky] = useState(false);
@@ -45,12 +46,18 @@ const Footer = ({ setActiveName }) => {
 
         if (!email) {
             toast.error('Please Write Email to subscribe')
+            return
         }
-        else {
-            await API.createNewsletter({ email }).then(res => {
-                toast.success(res?.message)
-                setEmail('')
-            }).catch(err => toast.error(err?.message))
+
+        setLoading(true)
+        try {
+            const res = await API.createNewsletter({ email })
+            toast.success(res?.message)
+            setEmail('')
+        } catch (err) {
+            toast.error(err?.message)
+        } finally {
+            setLoading(false)
         }
 
     }
@@ -65,16 +72,16 @@ const Footer = ({ setActiveName }) => {
                         <div >
                             <img src={logo} alt="GeekSouq Logo" loading='lazy' />
                             <p className='py-10  fs-20'>
-                                Single to manage all your <br />     businesses
+                                A single platform to manage all your <br /> businesses
                             </p>
                             <p className='py-16  fs-14'>
-                                Production-ready & easy to use Admin Template <br /> for Reliability and Customizability.
+                                Reliable, responsive, and easy-to-use web solutions <br /> built for growth and long-term business success.
                             </p>
                             <p className='py-16'>
                                 get our weekly newsletter
                             </p>
                             <div className='input-container'>
-                                <button onClick={handleSubmit}>Send</button>
+                                <button onClick={handleSubmit} disabled={loading} className="d-flex justify-content-center align-items-center">{loading ? <span className="btn-spinner" aria-hidden="true"></span> : 'Send'}</button>
                                 <input type="email" required name="" id="" placeholder='type in your email' value={email} onChange={e => setEmail(e.target.value)} />
                             </div>
                         </div>
@@ -88,32 +95,32 @@ const Footer = ({ setActiveName }) => {
                                 </Link>
                                 {/* Web App Development<br /> */}
                                 <Link to={`/?active=Web Development`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("App Development"); }}>
-                                    Mobile App
+                                    Social Media 
                                 </Link>
-                                <Link to={`/?active=E-Commerce`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("E-Commerce"); }}>
+                                {/* <Link to={`/?active=E-Commerce`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("E-Commerce"); }}>
                                     E-Commerce
-                                </Link>
+                                </Link> */}
                                 {/* Wordpress Development<br /> */}
                                 {/* Shopify Development<br /> */}
-                                <Link to={`/?active=Logo Designing`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Logo Designing"); }}>
+                                {/* <Link to={`/?active=Logo Designing`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Logo Designing"); }}>
                                     Logo Design
-                                </Link>
-                                <Link to={`/?active=Web Development`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Web Development"); }}>
+                                </Link> */}
+                                {/* <Link to={`/?active=Web Development`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Web Development"); }}>
                                     Web Design
-                                </Link>
+                                </Link> */}
 
                                 {/* Logo Design<br /> */}
-                                Branding<br />
+                                {/* Branding<br /> */}
 
 
                                 {/* Mobile Application<br /> */}
-                                <Link to={`/?active=Domain & Hosting`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Domain & Hosting"); }}>
+                                {/* <Link to={`/?active=Domain & Hosting`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("Domain & Hosting"); }}>
                                     Domain & Hosting
-                                </Link>
+                                </Link> */}
                                 {/* Domain & Hosting<br /> */}
-                                <Link to={`/?active=SEO`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("SEO"); }}>
+                                {/* <Link to={`/?active=SEO`} className="secondary-button d-flex align-items-center flex-row justify-content-between btn-Link" onClick={() => { scrollToDiv("price"); setShowNavbar(false); setActiveName("SEO"); }}>
                                     SEO
-                                </Link>
+                                </Link> */}
                                 {/* SEO<br /> */}
                             </p>
                         </div>
@@ -137,8 +144,9 @@ const Footer = ({ setActiveName }) => {
                                 </div>
                                 <p className='fs-18 py-16 d-flex align-items-center gap-8'><FiMapPin /> <span>Sharjah Media City (Shams),<br /> Sharjah, UAE</span></p>
                                 <p className='fs-18 py-16 d-flex align-items-center gap-8'><FiClock /> <span>Opening Hours:<br /> Mon - Sat: 09.00 AM - 06.00 PM</span></p>
-                                <p className='fs-18 py-16 social-links'>
+                                <p className='fs-18 py-16 social-links d-flex align-items-center gap-16'>
                                     <a href="https://www.facebook.com/profile.php?id=61591441683435" target="_blank" rel="noreferrer" aria-label="Facebook" className='facebook'><FaFacebook size={28} /></a>
+                                    <a href="https://wa.me/971568761752" target="_blank" rel="noreferrer" aria-label="WhatsApp" className='whatsapp'><FaWhatsapp size={28} /></a>
                                 </p>
                                 <div className='logos-div'>
                                     <span className='logo-span'>
