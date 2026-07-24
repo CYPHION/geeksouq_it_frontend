@@ -85,4 +85,83 @@
     animation: l2 1s infinite linear;
   }
   @keyframes l2 {to{transform: rotate(1turn)}}
+
+  .delete-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1100;
+    padding: 20px;
+
+    .delete-modal {
+      background-color: #ffffff;
+      border-radius: 14px;
+      padding: 28px 26px;
+      width: 100%;
+      max-width: 380px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+      .delete-modal-icon {
+        font-size: 44px;
+        color: #d64545;
+        margin-bottom: 12px;
+      }
+
+      .delete-modal-title {
+        margin: 0 0 8px;
+        font-size: 22px;
+        font-weight: 700;
+        color: #222222;
+      }
+
+      .delete-modal-text {
+        margin: 0 0 22px;
+        font-size: 14px;
+        color: #555555;
+      }
+
+      .delete-modal-actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+
+        button {
+          padding: 10px 22px;
+          border-radius: 8px;
+          font-weight: 600;
+          cursor: pointer;
+          border: none;
+          transition: opacity 0.2s, filter 0.2s;
+
+          &:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+          }
+        }
+
+        .delete-modal-cancel {
+          background-color: #ececec;
+          color: #333333;
+
+          &:not(:disabled):hover {
+            filter: brightness(0.95);
+          }
+        }
+
+        .delete-modal-confirm {
+          background-color: #d64545;
+          color: #ffffff;
+
+          &:not(:disabled):hover {
+            filter: brightness(1.08);
+          }
+        }
+      }
+    }
+  }
 }

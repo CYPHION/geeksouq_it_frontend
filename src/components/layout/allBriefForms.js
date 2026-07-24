@@ -10,6 +10,8 @@ export const AllBriefForms = () => {
     const [isVerified, setIsVerified] = useState(false)
     const [isLoading, setIsLoading] = useState(false)
     const [briefForms, setBriefForms] = useState([])
+    const [deleteId, setDeleteId] = useState(null)   // id pending deletion (modal open when not null)
+    const [isDeleting, setIsDeleting] = useState(false)
     const [credential, setCredentials] = useState({
         email: "",
         password: ""
@@ -61,18 +63,30 @@ export const AllBriefForms = () => {
         setIsLoading(false)
     }
 
-    const deleteBriefForms = async (id) => {
+    const confirmDelete = async () => {
+        // Guard against repeat clicks while a delete is already in flight — this
+        // was causing multiple API hits and errors.
+        if (isDeleting || deleteId == null) return;
+        setIsDeleting(true);
         try {
-            await API.deleteBreifForm(id);
-            getAllForms();
-            toast.success("Record deleted successfully")
+            await API.deleteBreifForm(deleteId);
+            toast.success("Record deleted successfully");
+            setDeleteId(null);
+            await getAllForms();
         } catch (error) {
             toast.error('An error occurred while deleting the form. Please try again.');
+        } finally {
+            setIsDeleting(false);
         }
     };
 
+    const closeDeleteModal = () => {
+        if (isDeleting) return; // don't allow dismissing while a delete is running
+        setDeleteId(null);
+    };
+
     const downloadFile = async (filePath) => {
-        const fullFilePath = URL + "/uploads/" + filePath;
+        const fullFilePath = URL + "/upload/" + filePath;
 
         try {
 
@@ -95,7 +109,7 @@ export const AllBriefForms = () => {
             accessor: 'download',
             Cell: ({ value }) => (
                 <button
-                    className="download-button"
+                    className={`download-button ${!value ? 'isDisabled' : ''}`}
                     onClick={() => downloadFile(value)}
                 >
                     Download
@@ -121,7 +135,7 @@ export const AllBriefForms = () => {
             Cell: ({ value }) => (
                 <button
                     className="delete-button"
-                    onClick={() => deleteBriefForms(value)}
+                    onClick={() => setDeleteId(value)}
                 >
                     <i className="fa fa-trash" aria-hidden="true" color="white"></i>
                 </button>
@@ -132,7 +146,6 @@ export const AllBriefForms = () => {
 
     useEffect(() => {
         const loggedIn = JSON.parse(localStorage.getItem('isLogin'));
-        console.log(loggedIn);
         if (loggedIn && loggedIn.isLogin) {
             setIsVerified(true);
         }
@@ -159,6 +172,36 @@ export const AllBriefForms = () => {
                 </form>
             </div>
             {isLoading && <div className="loader"></div>}
+
+            {deleteId != null && (
+                <div className="delete-modal-backdrop" onClick={closeDeleteModal}>
+                    <div className="delete-modal" onClick={(e) => e.stopPropagation()}>
+                        <i className="fa fa-exclamation-triangle delete-modal-icon" aria-hidden="true"></i>
+                        <h2 className="delete-modal-title">Are you sure?</h2>
+                        <p className="delete-modal-text">
+                            Do you really want to delete this record? This action cannot be undone.
+                        </p>
+                        <div className="delete-modal-actions">
+                            <button
+                                type="button"
+                                className="delete-modal-cancel"
+                                onClick={closeDeleteModal}
+                                disabled={isDeleting}
+                            >
+                                Cancel
+                            </button>
+                            <button
+                                type="button"
+                                className="delete-modal-confirm"
+                                onClick={confirmDelete}
+                                disabled={isDeleting}
+                            >
+                                {isDeleting ? "Deleting…" : "Delete"}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            )}
         </div>
     );
 }
