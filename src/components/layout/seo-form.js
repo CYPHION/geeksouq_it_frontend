@@ -184,7 +184,7 @@ const SeoForm = () => {
                 </div>
                 <div >
                     <TextArea label={"What key performance indicators (KPIs) are important for you to track?"} row={2}
-                        column={2} name="conversionSuccess"
+                        column={2} name="kpis"
                         value={formData.kpis}
                         onChange={handleChange}
 
