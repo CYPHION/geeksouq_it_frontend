@@ -41,8 +41,8 @@ function Accordion({ heading, dexcription, isActive, logo, icons }) {
 
 
     return (
-        <div className='panel' role='tabpanel' aria-expanded={isActive}>
-            <div className='panel__label' role='tab' >
+        <div className='panel'>
+            <div className='panel__label' >
                 <div className='d-flex align-items-center gap-8'>
                     {logo}
                     {heading}

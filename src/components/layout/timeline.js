@@ -55,8 +55,8 @@ const Timeline = () => {
             </ul>
             <p>Here is a sample of a Specifications Sheet.</p>`,
             icons: [
-                <img src={airtable} loading='lazy' />,
-                <img src={sheet} loading='lazy' />
+                <img src={airtable} alt="" loading='lazy' />,
+                <img src={sheet} alt="" loading='lazy' />
             ]
         },
         {
@@ -69,7 +69,7 @@ const Timeline = () => {
             </ul>
             <p>Sample Wireframe & Prototype (feel free to click around on the prototype).</p>`,
             icons: [
-                <img src={figma} loading='lazy' />
+                <img src={figma} alt="" loading='lazy' />
             ]
         },
         {
@@ -81,8 +81,8 @@ const Timeline = () => {
             <li>The estimate can then be modified, removing or adding optional features to suit your budget</li>
             </ul>`,
             icons: [
-                <img src={airtable} loading='lazy' />,
-                <img src={sheet} loading='lazy' />
+                <img src={airtable} alt="" loading='lazy' />,
+                <img src={sheet} alt="" loading='lazy' />
             ]
         },
         {
@@ -98,8 +98,8 @@ const Timeline = () => {
             <li>Emphasis on releasing features as soon as possible so that: <br/>  1.) You can test it and <br/> 2.) Your clients can use it.</li>
             </ul>`,
             icons: [
-                <img src={airtable} loading='lazy' />,
-                <img src={gitlab} loading='lazy' />
+                <img src={airtable} alt="" loading='lazy' />,
+                <img src={gitlab} alt="" loading='lazy' />
             ]
         },
         {
@@ -114,11 +114,11 @@ const Timeline = () => {
             <li>Supported devices: All modern iOS device, Android devices and computer browsers</li>
             </ul>`,
             icons: [
-                <img src={bStack} loading='lazy' />,
-                <img src={just} loading='lazy' />,
-                <img src={mocha} loading='lazy' />,
-                <img src={apptim} loading='lazy' />,
-                <img src={sele} loading='lazy' />,
+                <img src={bStack} alt="" loading='lazy' />,
+                <img src={just} alt="" loading='lazy' />,
+                <img src={mocha} alt="" loading='lazy' />,
+                <img src={apptim} alt="" loading='lazy' />,
+                <img src={sele} alt="" loading='lazy' />,
             ]
         },
         {
@@ -130,9 +130,9 @@ const Timeline = () => {
             <li>DevOps to automate these things (trigger test automatically, use Firebase to automatically report bugs and crashes).</li>
             </ul>`,
             icons: [
-                <img src={firebase} loading='lazy' />,
-                <img src={gitlab} loading='lazy' />,
-                <img src={crash} loading='lazy' />,
+                <img src={firebase} alt="" loading='lazy' />,
+                <img src={gitlab} alt="" loading='lazy' />,
+                <img src={crash} alt="" loading='lazy' />,
             ]
         },
         {
@@ -144,8 +144,8 @@ const Timeline = () => {
             <li>Putting out a Beta (if the app is already released) to let a small subsection of the user base play around with the updated app, and receive feedback before rolling it out to the entire userbase.</li>
             </ul>`,
             icons: [
-                <img src={launch} loading='lazy' />,
-                <img src={zoom} loading='lazy' />,
+                <img src={launch} alt="" loading='lazy' />,
+                <img src={zoom} alt="" loading='lazy' />,
             ]
         },
         {

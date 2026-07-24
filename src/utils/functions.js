@@ -1,5 +1,3 @@
-import html2canvas from 'html2canvas';
-import jsPDF from 'jspdf';
 import toast from 'react-hot-toast';
 import { API } from 'src/network/API';
 import { logoImageMap } from 'src/data/logoDesigns';
@@ -402,6 +400,12 @@ const waitForImages = (node, timeoutMs = 8000) => {
 };
 
 export const generateAndSendPDF = async (additionalData, type) => {
+    // Load the heavy PDF libraries on demand so they stay OUT of the initial
+    // bundle — they're only needed when a form is actually submitted.
+    const [{ default: html2canvas }, { default: jsPDF }] = await Promise.all([
+        import('html2canvas'),
+        import('jspdf'),
+    ]);
     return new Promise((resolve, reject) => {
         // Render a compact brief node off-screen and capture ONLY that, instead of
         // screenshotting the entire website page (the old cause of 50–100MB PDFs).

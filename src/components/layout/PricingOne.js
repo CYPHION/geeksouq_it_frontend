@@ -113,7 +113,7 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
             </div >
             <div style={{ position: 'relative' }}>
                 <div style={{ position: 'relative' }}>
-                    <img className='ellipse' src={ellipse} loading="lazy" />
+                    <img className='ellipse' src={ellipse} alt="" loading="lazy" />
                     <div className="row mb--50  " style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap' }} >
                         {visibleItems.map((data, index) => (
                             <div className="col-lg-4 " key={index}>
@@ -157,7 +157,7 @@ const PricingOne = ({ setOpen, setData, activeName }) => {
                         </div>
                     </div>
                 </div>
-                <img className='blueEllipse' src={blueEllipse} loading="lazy" />
+                <img className='blueEllipse' src={blueEllipse} alt="" loading="lazy" />
             </div>
             <div className='bottom-div'>
                 <div className='innerDiv'>

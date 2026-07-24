@@ -25,9 +25,17 @@
     content="GeekSouq is a software agency offering web development, mobile apps, SEO, social media marketing, logo design and content writing services." />
   <meta name="twitter:image" content="https://geeksouq.com/logo512.png" data-rh="true" />
 
-  <!-- Speeds up loading of the Poppins font imported in global.scss -->
+  <!-- Poppins font: preconnect + non-render-blocking load (media=print flips to all
+       on load) so it never blocks first paint; display=swap avoids invisible text. -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
+  </noscript>
 
   <!-- Structured data for search engines -->
   <script type="application/ld+json">

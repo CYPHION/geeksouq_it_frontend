@@ -124,7 +124,7 @@ const Testimonial = () => {
                     }`}
                 >
                   <div className="testimonial">
-                    <h5 className="testimonial__header">{testimonial.name}</h5>
+                    <p className="testimonial__header">{testimonial.name}</p>
                     <blockquote className="testimonial__text">
                       {testimonial.review}
                     </blockquote>

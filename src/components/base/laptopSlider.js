@@ -46,7 +46,7 @@ const LaptopSliderComponent = ({ slide = false, imgId, currentImg, slidesData, i
                                 className="viewport"
                             >
                                 <a href={elem.image} target='_blank' prefetch="true">
-                                    <img src={!slide ? initial : elem.image} alt={elem.text} style={{ objectFit: 'cover', height: '100%' }} />
+                                    <img src={!slide ? initial : elem.image} alt={elem.text} fetchpriority={index === 0 ? 'high' : undefined} style={{ objectFit: 'cover', height: '100%' }} />
                                 </a>
 
                             </div>

@@ -163,7 +163,7 @@ function Calendar() {
           </button>
         </div>
       </div>}
-      <img src={Clogo} className='Clogo' loading='lazy' />
+      <img src={Clogo} className='Clogo' alt="" loading='lazy' />
       {/* <Calendely /> */}
 
       <div className="cal-inner-div d-flex ">
